@@ -1,0 +1,815 @@
+  <div class="">
+
+    <!-- ===== Header ===== -->
+    <div class="flex items-center justify-between gap-4 flex-wrap mb-5">
+      <div class="flex items-center gap-3">
+        <span class="w-11 h-11 bg-white dark:bg-dark-2 flex items-center justify-center rounded-full text-xl text-primary-600 shadow-md shrink-0 dark:text-primary-500"><i class="ph ph-tag"></i></span>
+        <div>
+          <h2 class="text-lg font-semibold text-neutral-700 dark:text-white mb-1">Hello there, Jack Miller</h2>
+          <span class="font-normal text-sm text-neutral-500 dark:text-neutral-400">Welcome back, Let's make today a productive one!</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <div class="relative">
+          <button class="bg-white dark:bg-dark-2 border border-neutral-200 dark:border-neutral-600 shadow-md text-neutral-500 dark:text-neutral-300 rounded-full px-5 py-2.5 inline-flex items-center gap-2 text-sm font-medium" type="button" data-dropdown-toggle="ddFilter">
+            Filter By <iconify-icon icon="lucide:chevron-down" class="text-base leading-none"></iconify-icon>
+          </button>
+          <div id="ddFilter" class="hidden z-30 w-32 p-2 bg-white dark:bg-dark-2 rounded-lg border border-neutral-200 dark:border-neutral-600 shadow-lg">
+            <button type="button" class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-slate-700 hover:text-neutral-900 dark:hover:text-white">Today</button>
+            <button type="button" class="w-full text-left px-4 py-2 rounded text-neutral-500 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-slate-700 hover:text-neutral-900 dark:hover:text-white">This Week</button>
+          </div>
+        </div>
+        <a href="javascript:void(0)" class="w-11 h-11 bg-primary-600 hover:bg-primary-700 text-white rounded-full flex items-center justify-center shrink-0 text-xl"><i class="ph ph-download-simple"></i></a>
+        <a href="javascript:void(0)" class="w-11 h-11 bg-success-600 hover:bg-success-700 text-white rounded-full flex items-center justify-center shrink-0 text-xl"><i class="ph ph-share-network"></i></a>
+      </div>
+    </div>
+
+    <!-- ===== Stat cards ===== -->
+    <div class="grid grid-cols-12 gap-5">
+
+      <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+        <div class="bg-white dark:bg-dark-2 p-5 rounded-2xl h-full">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-11 h-11 rounded-full flex items-center justify-center shrink-0 text-white text-xl" style="background:#6366f1;"><i class="ph ph-wallet"></i></span>
+            <div><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal block">Number Of Sales</span><h2 class="font-bold mb-0 text-2xl text-neutral-900 dark:text-white">32,745</h2></div>
+          </div>
+          <div class="flex items-center gap-1 text-sm"><span class="text-primary-600 font-semibold flex items-center gap-1 dark:text-primary-500"><i class="ph ph-trend-up"></i>88.5%</span><span class="text-neutral-500 dark:text-neutral-400">This Month</span></div>
+        </div>
+      </div>
+
+      <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+        <div class="bg-white dark:bg-dark-2 p-5 rounded-2xl h-full">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-11 h-11 rounded-full flex items-center justify-center shrink-0 text-white text-xl" style="background:#22c55e;"><i class="ph ph-currency-dollar"></i></span>
+            <div><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal block">Profit By Sale</span><h2 class="font-bold mb-0 text-2xl text-neutral-900 dark:text-white">$9,425</h2></div>
+          </div>
+          <div class="flex items-center gap-1 text-sm"><span class="text-success-600 font-semibold flex items-center gap-1 dark:text-success-500"><i class="ph ph-trend-up"></i>88.5%</span><span class="text-neutral-500 dark:text-neutral-400">This Month</span></div>
+        </div>
+      </div>
+
+      <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+        <div class="bg-white dark:bg-dark-2 p-5 rounded-2xl h-full">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-11 h-11 rounded-full flex items-center justify-center shrink-0 text-white text-xl" style="background:#eab308;"><i class="ph ph-credit-card"></i></span>
+            <div><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal block">Total Revenue</span><h2 class="font-bold mb-0 text-2xl text-neutral-900 dark:text-white">$23,145</h2></div>
+          </div>
+          <div class="flex items-center gap-1 text-sm"><span class="text-warning-600 font-semibold flex items-center gap-1 dark:text-warning-500"><i class="ph ph-trend-down"></i>3.4%</span><span class="text-neutral-500 dark:text-neutral-400">This Month</span></div>
+        </div>
+      </div>
+
+      <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+        <div class="bg-white dark:bg-dark-2 p-5 rounded-2xl h-full">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-11 h-11 rounded-full flex items-center justify-center shrink-0 text-white text-xl" style="background:#f87171;"><i class="ph ph-users-three"></i></span>
+            <div><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal block">Total Customers</span><h2 class="font-bold mb-0 text-2xl text-neutral-900 dark:text-white">3,532</h2></div>
+          </div>
+          <div class="flex items-center gap-1 text-sm"><span class="text-danger-600 font-semibold flex items-center gap-1 dark:text-danger-500"><i class="ph ph-trend-down"></i>4.5%</span><span class="text-neutral-500 dark:text-neutral-400">This Month</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===== Visitors By Device + Sales Revenue ===== -->
+    <div class="grid grid-cols-12 gap-5 mt-5">
+
+      <!-- Visitors By Device -->
+      <div class="col-span-12 lg:col-span-5 2xl:col-span-4">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 mb-3 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-warning-50 dark:bg-warning-600/10 border border-warning-200 dark:border-warning-600/20 rounded-full flex items-center justify-center shrink-0"><i class="ph ph-devices text-warning-600 text-2xl dark:text-warning-500"></i></div>
+              <div><h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Visitors By Device</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Device Usage Summary Overview</span></div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8"><option>Weekly</option><option>Monthly</option></select>
+          </div>
+
+          <div class="relative">
+            <div id="visitorsDeviceGauge"></div>
+            <div class="absolute left-1/2 bottom-3.5 -translate-x-1/2 w-full text-center pointer-events-none">
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal block mb-1">Total Visitors</span>
+              <h2 class="font-bold mb-0 text-2xl text-neutral-900 dark:text-white">65.59K</h2>
+            </div>
+          </div>
+
+          <div class="flex flex-col mt-2 divide-y divide-neutral-100 dark:divide-neutral-700">
+            <div class="flex items-center justify-between gap-2 py-3 px-2">
+              <div class="flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#22c55e;"></span><span class="text-neutral-900 dark:text-white text-sm font-medium">Desktop</span></div>
+              <span class="text-success-600 text-xs font-semibold inline-flex items-center gap-1 dark:text-success-500"><i class="ph ph-trend-up"></i>48%</span>
+              <span class="text-neutral-900 dark:text-white text-sm font-bold text-right" style="min-width:56px;">50364</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-3 px-2">
+              <div class="flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#d946ef;"></span><span class="text-neutral-900 dark:text-white text-sm font-medium">Mobile</span></div>
+              <span class="text-danger-600 text-xs font-semibold inline-flex items-center gap-1 dark:text-danger-500"><i class="ph ph-trend-down"></i>36.23%</span>
+              <span class="text-neutral-900 dark:text-white text-sm font-bold text-right" style="min-width:56px;">93457</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-3 px-2">
+              <div class="flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#06b6d4;"></span><span class="text-neutral-900 dark:text-white text-sm font-medium">Laptop</span></div>
+              <span class="text-success-600 text-xs font-semibold inline-flex items-center gap-1 dark:text-success-500"><i class="ph ph-trend-up"></i>38.43%</span>
+              <span class="text-neutral-900 dark:text-white text-sm font-bold text-right" style="min-width:56px;">45904</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-3 px-2">
+              <div class="flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#0d9488;"></span><span class="text-neutral-900 dark:text-white text-sm font-medium">Tablet</span></div>
+              <span class="text-success-600 text-xs font-semibold inline-flex items-center gap-1 dark:text-success-500"><i class="ph ph-trend-up"></i>83%</span>
+              <span class="text-neutral-900 dark:text-white text-sm font-bold text-right" style="min-width:56px;">43359</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-3 px-2">
+              <div class="flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#facc15;"></span><span class="text-neutral-900 dark:text-white text-sm font-medium">Smart TV</span></div>
+              <span class="text-danger-600 text-xs font-semibold inline-flex items-center gap-1 dark:text-danger-500"><i class="ph ph-trend-down"></i>6%</span>
+              <span class="text-neutral-900 dark:text-white text-sm font-bold text-right" style="min-width:56px;">16627</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-3 px-2">
+              <div class="flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#f87171;"></span><span class="text-neutral-900 dark:text-white text-sm font-medium">Smart Watch</span></div>
+              <span class="text-success-600 text-xs font-semibold inline-flex items-center gap-1 dark:text-success-500"><i class="ph ph-trend-up"></i>7%</span>
+              <span class="text-neutral-900 dark:text-white text-sm font-bold text-right" style="min-width:56px;">70443</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sales Revenue -->
+      <div class="col-span-12 lg:col-span-7 2xl:col-span-8">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-[20px] h-full">
+          <div class="flex items-start justify-between gap-2 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-lilac-50 dark:bg-lilac-600/10 border border-lilac-100 dark:border-lilac-600/20 rounded-full flex items-center justify-center shrink-0"><i class="ph ph-calendar-blank text-lilac-600 text-2xl"></i></div>
+              <div><h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Sales Revenue</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Boost your sales by implementing effective strategies and engaging with customers.</span></div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8"><option>This Week</option><option>This Month</option></select>
+          </div>
+
+          <div id="salesRevenueChart"></div>
+
+          <div class="flex items-center justify-center flex-wrap gap-5 mt-3">
+            <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#06b6d4;"></span><span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Delivered</span></div>
+            <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:#f87171;"></span><span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Cancelled</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===== Browser Activity + Recent Transactions + Top Revenue Channels ===== -->
+    <div class="grid grid-cols-12 gap-5 mt-5">
+
+      <!-- Browser Activity -->
+      <div class="col-span-12 lg:col-span-6 2xl:col-span-4">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-2xl h-full flex flex-col">
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <div class="flex items-center gap-3">
+              <span class="w-11 h-11 bg-lilac-100 dark:bg-lilac-600/20 flex items-center justify-center rounded-full text-xl text-lilac-600 shrink-0"><i class="ph ph-globe-hemisphere-west"></i></span>
+              <div><h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Browser Activity</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Identify popular browsers</span></div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8"><option>Weekly</option><option>Monthly</option><option>Yearly</option></select>
+          </div>
+
+          <div class="overflow-x-auto grow">
+            <table id="browserActivityTable" class="w-full min-w-max">
+              <thead>
+                <tr>
+                  <th class="text-sm font-semibold text-neutral-500 dark:text-neutral-400 py-3 px-4 text-left whitespace-nowrap">Browser</th>
+                  <th class="text-sm font-semibold text-neutral-500 dark:text-neutral-400 py-3 px-4 text-left whitespace-nowrap">Sessions</th>
+                  <th class="text-sm font-semibold text-neutral-500 dark:text-neutral-400 py-3 px-4 text-left whitespace-nowrap">Bounce Rate</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3.5 px-4 whitespace-nowrap"><div class="flex items-center gap-2.5"><iconify-icon icon="logos:firefox" width="32" height="32" class="shrink-0"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Mozilla Firefox</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Mozilla,Inc</span></div></div></td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">4500</td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">4500</td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3.5 px-4 whitespace-nowrap"><div class="flex items-center gap-2.5"><iconify-icon icon="logos:microsoft-edge" width="32" height="32" class="shrink-0"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Microsoft Edge</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Microsoft,Inc</span></div></div></td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">7837</td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">7837</td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3.5 px-4 whitespace-nowrap"><div class="flex items-center gap-2.5"><iconify-icon icon="logos:safari" width="32" height="32" class="shrink-0"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Safari</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Assignee</span></div></div></td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">8371</td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">8371</td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3.5 px-4 whitespace-nowrap"><div class="flex items-center gap-2.5"><iconify-icon icon="logos:chrome" width="32" height="32" class="shrink-0"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Google Chrome</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Google,Inc</span></div></div></td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">7403</td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">7403</td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3.5 px-4 whitespace-nowrap"><div class="flex items-center gap-2.5"><iconify-icon icon="logos:opera" width="32" height="32" class="shrink-0"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Opera Mini</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Opera,Inc</span></div></div></td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">9183</td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">9183</td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3.5 px-4 whitespace-nowrap"><div class="flex items-center gap-2.5"><iconify-icon icon="logos:safari" width="32" height="32" class="shrink-0"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Safari</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Apple Corp,Inc</span></div></div></td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">9183</td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">9183</td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3.5 px-4 whitespace-nowrap"><div class="flex items-center gap-2.5"><iconify-icon icon="logos:microsoft-edge" width="32" height="32" class="shrink-0"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Microsoft Edge</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Microsoft,Inc</span></div></div></td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">7837</td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">7837</td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3.5 px-4 whitespace-nowrap"><div class="flex items-center gap-2.5"><iconify-icon icon="flat-color-icons:globe" width="32" height="32" class="shrink-0"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Others</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Others,Inc</span></div></div></td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">8397</td>
+                  <td class="py-3.5 px-4 text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">8397</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="mt-4 pt-4"><a href="javascript:void(0)" class="text-primary-600 hover:text-primary-800 font-semibold text-sm inline-flex items-center gap-2 dark:text-primary-500">See All Activity <i class="ph ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></a></div>
+        </div>
+      </div>
+
+      <!-- Recent Transactions -->
+      <div class="col-span-12 lg:col-span-6 2xl:col-span-4">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-2xl h-full flex flex-col">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <div class="flex items-center gap-3">
+              <span class="w-11 h-11 bg-warning-100 dark:bg-warning-600/20 flex items-center justify-center rounded-full text-xl text-warning-600 shrink-0 dark:text-warning-500"><i class="ph ph-swap"></i></span>
+              <div><h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Recent Transactions</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Latest transaction activity.</span></div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8"><option>Weekly</option><option>Monthly</option><option>Yearly</option></select>
+          </div>
+
+          <div class="grow divide-y divide-neutral-100 dark:divide-neutral-700">
+            <div class="flex items-center justify-between gap-3 py-3 px-2 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700"><div class="flex items-center gap-3"><span class="w-11 h-11 flex items-center justify-center rounded-full shrink-0 text-xl bg-success-100 dark:bg-success-600/20 text-success-600 dark:text-success-500"><i class="ph ph-qr-code"></i></span><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">UPI Payment</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Online Transaction</span></div></div><div class="text-right"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">$84.50</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">12 Jun, 2026</span></div></div>
+            <div class="flex items-center justify-between gap-3 py-3 px-2 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700"><div class="flex items-center gap-3"><span class="w-11 h-11 flex items-center justify-center rounded-full shrink-0 text-xl bg-danger-100 dark:bg-danger-600/20 text-danger-600 dark:text-danger-500"><i class="ph ph-wallet"></i></span><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Digital Wallet</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Card Payment</span></div></div><div class="text-right"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">$456.75</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">12 Jun, 2026</span></div></div>
+            <div class="flex items-center justify-between gap-3 py-3 px-2 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700"><div class="flex items-center gap-3"><span class="w-11 h-11 flex items-center justify-center rounded-full shrink-0 text-xl bg-info-100 dark:bg-info-600/20 text-info-600 dark:text-info-500"><i class="ph ph-credit-card"></i></span><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Mastro Card ****7893</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Online Transaction</span></div></div><div class="text-right"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">$2,450.00</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">12 Jun, 2026</span></div></div>
+            <div class="flex items-center justify-between gap-3 py-3 px-2 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700"><div class="flex items-center gap-3"><span class="w-11 h-11 flex items-center justify-center rounded-full shrink-0 text-xl bg-warning-100 dark:bg-warning-600/20 text-warning-600 dark:text-warning-500"><i class="ph ph-money"></i></span><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Cash On Delivery</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Pay On Delivery</span></div></div><div class="text-right"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">$415.00</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">12 Jun, 2026</span></div></div>
+            <div class="flex items-center justify-between gap-3 py-3 px-2 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700"><div class="flex items-center gap-3"><span class="w-11 h-11 flex items-center justify-center rounded-full shrink-0 text-xl bg-success-100 dark:bg-success-600/20 text-success-600 dark:text-success-500"><i class="ph ph-money"></i></span><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Cash On Delivery</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Pay On Delivery</span></div></div><div class="text-right"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">$812.99</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">12 Jun, 2026</span></div></div>
+            <div class="flex items-center justify-between gap-3 py-3 px-2 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700"><div class="flex items-center gap-3"><span class="w-11 h-11 flex items-center justify-center rounded-full shrink-0 text-xl bg-warning-100 dark:bg-warning-600/20 text-warning-600 dark:text-warning-500"><i class="ph ph-credit-card"></i></span><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Visa Card ****2563</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Card Payment</span></div></div><div class="text-right"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">$712.99</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">12 Jun, 2026</span></div></div>
+            <div class="flex items-center justify-between gap-3 py-3 px-2 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700"><div class="flex items-center gap-3"><span class="w-11 h-11 flex items-center justify-center rounded-full shrink-0 text-xl bg-danger-100 dark:bg-danger-600/20 text-danger-600 dark:text-danger-500"><i class="ph ph-wallet"></i></span><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Digital Wallet</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Online Transaction</span></div></div><div class="text-right"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">$312.99</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">12 Jun, 2026</span></div></div>
+            <div class="flex items-center justify-between gap-3 py-3 px-2 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700"><div class="flex items-center gap-3"><span class="w-11 h-11 flex items-center justify-center rounded-full shrink-0 text-xl bg-cyan-100 dark:bg-cyan-600/20 text-cyan-600 dark:text-cyan-500"><i class="ph ph-qr-code"></i></span><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">UPI Payment</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Online Transaction</span></div></div><div class="text-right"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">$112.99</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">12 Jun, 2026</span></div></div>
+          </div>
+
+          <div class="mt-4 pt-4"><a href="javascript:void(0)" class="text-primary-600 hover:text-primary-800 font-semibold text-sm inline-flex items-center gap-2 dark:text-primary-500">See All Transactions <i class="ph ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></a></div>
+        </div>
+      </div>
+
+      <!-- Top Revenue Channels -->
+      <div class="col-span-12 lg:col-span-12 2xl:col-span-4">
+        <div class="bg-white dark:bg-dark-2 p-6 rounded-2xl h-full">
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <div class="flex items-center gap-3">
+              <span class="w-11 h-11 bg-lilac-100 dark:bg-lilac-600/20 flex items-center justify-center rounded-full text-xl text-lilac-600 shrink-0"><i class="ph ph-package"></i></span>
+              <div><h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Top Revenue Channels</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Primary Sources of Revenue</span></div>
+            </div>
+            <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8"><option>Weekly</option><option>Monthly</option><option>Yearly</option></select>
+          </div>
+
+          <!-- Segmented bar -->
+          <div class="flex mb-2">
+            <span class="text-sm font-semibold text-neutral-900 dark:text-white" style="width:25%;">25%</span>
+            <span class="text-sm font-semibold text-neutral-900 dark:text-white" style="width:45%;">45%</span>
+            <span class="text-sm font-semibold text-neutral-900 dark:text-white" style="width:15%;">15%</span>
+            <span class="text-sm font-semibold text-neutral-900 dark:text-white" style="width:5%;">5%</span>
+            <span class="text-sm font-semibold text-neutral-900 dark:text-white text-right" style="width:15%;">15%</span>
+          </div>
+          <div class="flex h-2.5 rounded-full overflow-hidden">
+            <span class="bg-cyan-600 h-full" style="width:25%;"></span>
+            <span class="bg-success-600 h-full" style="width:45%;"></span>
+            <span class="bg-warning-600 h-full" style="width:15%;"></span>
+            <span class="bg-primary-600 h-full" style="width:5%;"></span>
+            <span class="bg-danger-600 h-full" style="width:15%;"></span>
+          </div>
+
+          <!-- Overall Adds -->
+          <div class="flex items-center justify-between gap-2 mt-4 pb-4 mb-2 border-b border-neutral-200 dark:border-neutral-600">
+            <span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">Overall Adds</span>
+            <div class="flex items-center gap-2"><span class="text-success-600 text-xs font-semibold inline-flex items-center gap-1 dark:text-success-500"><i class="ph ph-arrows-down-up text-xs"></i>3.5%</span><h2 class="mb-0 font-bold text-base text-neutral-900 dark:text-white">2,25,957</h2></div>
+          </div>
+
+          <!-- Channel list -->
+          <div class="divide-y divide-neutral-100 dark:divide-neutral-700">
+            <div class="flex items-center gap-3 py-[15px]">
+              <span class="w-10 h-10 flex items-center justify-center rounded-full shrink-0 text-lg bg-success-100 dark:bg-success-600/20 text-success-600 dark:text-success-500"><i class="ph ph-google-logo"></i></span>
+              <div class="grow min-w-0">
+                <div class="flex items-center justify-between gap-2 mb-2"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Google Ads</h2><div class="flex items-center gap-2"><span class="text-sm font-bold text-neutral-900 dark:text-white">$ 73.02</span><span class="inline-flex items-center gap-1 rounded-full bg-success-50 dark:bg-success-600/10 text-success-600 px-2 py-0.5 font-semibold text-xs dark:text-success-500"><i class="ph ph-arrows-down-up text-xs"></i>3.5%</span></div></div>
+                <div class="h-[5px] rounded-full bg-neutral-200 dark:bg-neutral-700 overflow-hidden"><span class="block h-full rounded-full bg-success-600" style="width:62%;"></span></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 py-[15px]">
+              <span class="w-10 h-10 flex items-center justify-center rounded-full shrink-0 text-lg bg-info-100 dark:bg-info-600/20 text-info-600 dark:text-info-500"><i class="ph ph-facebook-logo"></i></span>
+              <div class="grow min-w-0">
+                <div class="flex items-center justify-between gap-2 mb-2"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Facebook Ads</h2><div class="flex items-center gap-2"><span class="text-sm font-bold text-neutral-900 dark:text-white">$ 92.93</span><span class="inline-flex items-center gap-1 rounded-full bg-info-50 dark:bg-info-600/10 text-info-600 px-2 py-0.5 font-semibold text-xs dark:text-info-500"><i class="ph ph-arrows-down-up text-xs"></i>4.2%</span></div></div>
+                <div class="h-[5px] rounded-full bg-neutral-200 dark:bg-neutral-700 overflow-hidden"><span class="block h-full rounded-full bg-cyan-600" style="width:55%;"></span></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 py-[15px]">
+              <span class="w-10 h-10 flex items-center justify-center rounded-full shrink-0 text-lg bg-lilac-100 dark:bg-lilac-600/20 text-lilac-600"><i class="ph ph-envelope-simple"></i></span>
+              <div class="grow min-w-0">
+                <div class="flex items-center justify-between gap-2 mb-2"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Email Marketing</h2><div class="flex items-center gap-2"><span class="text-sm font-bold text-neutral-900 dark:text-white">$ 4500</span><span class="inline-flex items-center gap-1 rounded-full bg-primary-50 dark:bg-primary-600/10 text-primary-600 px-2 py-0.5 font-semibold text-xs dark:text-primary-500"><i class="ph ph-arrows-down-up text-xs"></i>4.5%</span></div></div>
+                <div class="h-[5px] rounded-full bg-neutral-200 dark:bg-neutral-700 overflow-hidden"><span class="block h-full rounded-full bg-primary-600" style="width:70%;"></span></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 py-[15px]">
+              <span class="w-10 h-10 flex items-center justify-center rounded-full shrink-0 text-lg bg-warning-100 dark:bg-warning-600/20 text-warning-600 dark:text-warning-500"><i class="ph ph-share-network"></i></span>
+              <div class="grow min-w-0">
+                <div class="flex items-center justify-between gap-2 mb-2"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Referral Traffic</h2><div class="flex items-center gap-2"><span class="text-sm font-bold text-neutral-900 dark:text-white">$ 837.92</span><span class="inline-flex items-center gap-1 rounded-full bg-warning-50 dark:bg-warning-600/10 text-warning-600 px-2 py-0.5 font-semibold text-xs dark:text-warning-500"><i class="ph ph-arrows-down-up text-xs"></i>7.5%</span></div></div>
+                <div class="h-[5px] rounded-full bg-neutral-200 dark:bg-neutral-700 overflow-hidden"><span class="block h-full rounded-full bg-warning-600" style="width:50%;"></span></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 py-[15px]">
+              <span class="w-10 h-10 flex items-center justify-center rounded-full shrink-0 text-lg bg-danger-100 dark:bg-danger-600/20 text-danger-600 dark:text-danger-500"><i class="ph ph-arrow-bend-up-right"></i></span>
+              <div class="grow min-w-0">
+                <div class="flex items-center justify-between gap-2 mb-2"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Direct Traffic</h2><div class="flex items-center gap-2"><span class="text-sm font-bold text-neutral-900 dark:text-white">$ 475.12</span><span class="inline-flex items-center gap-1 rounded-full bg-danger-50 dark:bg-danger-600/10 text-danger-600 px-2 py-0.5 font-semibold text-xs dark:text-danger-500"><i class="ph ph-arrow-down text-xs"></i>3.1%</span></div></div>
+                <div class="h-[5px] rounded-full bg-neutral-200 dark:bg-neutral-700 overflow-hidden"><span class="block h-full rounded-full bg-primary-600" style="width:65%;"></span></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 py-[15px]">
+              <span class="w-10 h-10 flex items-center justify-center rounded-full shrink-0 text-lg bg-info-100 dark:bg-info-600/20 text-info-600 dark:text-info-500"><i class="ph ph-facebook-logo"></i></span>
+              <div class="grow min-w-0">
+                <div class="flex items-center justify-between gap-2 mb-2"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Facebook Ads</h2><div class="flex items-center gap-2"><span class="text-sm font-bold text-neutral-900 dark:text-white">$ 92.93</span><span class="inline-flex items-center gap-1 rounded-full bg-info-50 dark:bg-info-600/10 text-info-600 px-2 py-0.5 font-semibold text-xs dark:text-info-500"><i class="ph ph-arrows-down-up text-xs"></i>4.2%</span></div></div>
+                <div class="h-[5px] rounded-full bg-neutral-200 dark:bg-neutral-700 overflow-hidden"><span class="block h-full rounded-full bg-cyan-600" style="width:55%;"></span></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 py-[15px]">
+              <span class="w-10 h-10 flex items-center justify-center rounded-full shrink-0 text-lg bg-lilac-100 dark:bg-lilac-600/20 text-lilac-600"><i class="ph ph-envelope-simple"></i></span>
+              <div class="grow min-w-0">
+                <div class="flex items-center justify-between gap-2 mb-2"><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Email Marketing</h2><div class="flex items-center gap-2"><span class="text-sm font-bold text-neutral-900 dark:text-white">$ 4500</span><span class="inline-flex items-center gap-1 rounded-full bg-primary-50 dark:bg-primary-600/10 text-primary-600 px-2 py-0.5 font-semibold text-xs dark:text-primary-500"><i class="ph ph-arrows-down-up text-xs"></i>4.5%</span></div></div>
+                <div class="h-[5px] rounded-full bg-neutral-200 dark:bg-neutral-700 overflow-hidden"><span class="block h-full rounded-full bg-primary-600" style="width:70%;"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===== Upcoming Sales + Top Categories + Top Audience Locations ===== -->
+    <div class="grid grid-cols-12 gap-5 mt-5">
+
+      <!-- Upcoming Sales -->
+      <div class="col-span-12 2xl:col-span-4">
+        <div class="bg-white dark:bg-dark-2 border border-neutral-200 dark:border-neutral-600 p-6 rounded-2xl h-full">
+          <div class="flex items-center justify-between gap-2 mb-6">
+            <div class="flex items-center gap-3">
+              <span class="w-11 h-11 bg-info-100 dark:bg-info-600/20 flex items-center justify-center rounded-full text-xl text-info-600 shrink-0 dark:text-info-500"><i class="ph ph-shopping-bag"></i></span>
+              <div><h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Upcoming Sales</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Sales are coming soon, don't miss!</span></div>
+            </div>
+            <a href="javascript:void(0)" class="text-primary-600 hover:text-primary-800 font-semibold text-sm inline-flex items-center gap-1 shrink-0 dark:text-primary-500">View All <i class="ph ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></a>
+          </div>
+
+          <div>
+            <div class="grid grid-cols-[60px_22px_1fr] gap-3 pb-10">
+              <div><span class="text-neutral-500 dark:text-neutral-400 text-sm block">Nov, 24</span><h2 class="font-bold mb-0 text-base text-neutral-900 dark:text-white">2025</h2></div>
+              <div class="relative flex justify-center after:content-[''] after:absolute after:top-[22px] after:left-1/2 after:-translate-x-1/2 after:w-0.5 after:bg-neutral-200 dark:after:bg-neutral-600 after:h-[calc(100%+38px)]"><span class="w-[18px] h-[18px] rounded-full border-4 border-current bg-white dark:bg-dark-2 mt-1 z-[1] text-success-600 dark:text-success-500"></span></div>
+              <div><h2 class="font-bold mb-1 text-base text-neutral-900 dark:text-white">Black Friday Sale</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm block mb-2">Online &amp; In-Store - All Customers</span><span class="inline-flex rounded-full bg-success-50 dark:bg-success-600/10 text-success-600 px-5 py-2.5 font-semibold text-xs dark:text-success-500">Up to 70% off</span></div>
+            </div>
+            <div class="grid grid-cols-[60px_22px_1fr] gap-3 pb-10">
+              <div><span class="text-neutral-500 dark:text-neutral-400 text-sm block">Dec, 20</span><h2 class="font-bold mb-0 text-base text-neutral-900 dark:text-white">2025</h2></div>
+              <div class="relative flex justify-center after:content-[''] after:absolute after:top-[22px] after:left-1/2 after:-translate-x-1/2 after:w-0.5 after:bg-neutral-200 dark:after:bg-neutral-600 after:h-[calc(100%+38px)]"><span class="w-[18px] h-[18px] rounded-full border-4 border-current bg-white dark:bg-dark-2 mt-1 z-[1] text-danger-600 dark:text-danger-500"></span></div>
+              <div><h2 class="font-bold mb-1 text-base text-neutral-900 dark:text-white">Holiday Blowout Sale</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm block mb-2">Online Exclusive - VIP Members</span><span class="inline-flex rounded-full bg-danger-50 dark:bg-danger-600/10 text-danger-600 px-5 py-2.5 font-semibold text-xs dark:text-danger-500">Flat 40% off</span></div>
+            </div>
+            <div class="grid grid-cols-[60px_22px_1fr] gap-3 pb-10">
+              <div><span class="text-neutral-500 dark:text-neutral-400 text-sm block">Jan, 10</span><h2 class="font-bold mb-0 text-base text-neutral-900 dark:text-white">2026</h2></div>
+              <div class="relative flex justify-center after:content-[''] after:absolute after:top-[22px] after:left-1/2 after:-translate-x-1/2 after:w-0.5 after:bg-neutral-200 dark:after:bg-neutral-600 after:h-[calc(100%+38px)]"><span class="w-[18px] h-[18px] rounded-full border-4 border-current bg-white dark:bg-dark-2 mt-1 z-[1] text-warning-600 dark:text-warning-500"></span></div>
+              <div><h2 class="font-bold mb-1 text-base text-neutral-900 dark:text-white">Summer Clearance</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm block mb-2">In-Store Only - All Customers</span><span class="inline-flex rounded-full bg-warning-50 dark:bg-warning-600/10 text-warning-600 px-5 py-2.5 font-semibold text-xs dark:text-warning-500">Up to 50% off</span></div>
+            </div>
+            <div class="grid grid-cols-[60px_22px_1fr] gap-3 pb-10">
+              <div><span class="text-neutral-500 dark:text-neutral-400 text-sm block">Feb, 15</span><h2 class="font-bold mb-0 text-base text-neutral-900 dark:text-white">2026</h2></div>
+              <div class="relative flex justify-center after:content-[''] after:absolute after:top-[22px] after:left-1/2 after:-translate-x-1/2 after:w-0.5 after:bg-neutral-200 dark:after:bg-neutral-600 after:h-[calc(100%+38px)]"><span class="w-[18px] h-[18px] rounded-full border-4 border-current bg-white dark:bg-dark-2 mt-1 z-[1] text-primary-600 dark:text-primary-500"></span></div>
+              <div><h2 class="font-bold mb-1 text-base text-neutral-900 dark:text-white">Flash Electronics Sale</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm block mb-2">Online &amp; In-Store - All Customers</span><span class="inline-flex rounded-full bg-primary-50 dark:bg-primary-600/10 text-primary-600 px-5 py-2.5 font-semibold text-xs dark:text-primary-500">Buy 1 Get 1 Free</span></div>
+            </div>
+            <div class="grid grid-cols-[60px_22px_1fr] gap-3 pb-10">
+              <div><span class="text-neutral-500 dark:text-neutral-400 text-sm block">Mar, 25</span><h2 class="font-bold mb-0 text-base text-neutral-900 dark:text-white">2026</h2></div>
+              <div class="relative flex justify-center after:content-[''] after:absolute after:top-[22px] after:left-1/2 after:-translate-x-1/2 after:w-0.5 after:bg-neutral-200 dark:after:bg-neutral-600 after:h-[calc(100%+38px)]"><span class="w-[18px] h-[18px] rounded-full border-4 border-current bg-white dark:bg-dark-2 mt-1 z-[1] text-danger-600 dark:text-danger-500"></span></div>
+              <div><h2 class="font-bold mb-1 text-base text-neutral-900 dark:text-white">Tour Sale Discount</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm block mb-2">Online &amp; In-Store - All Customers</span><span class="inline-flex rounded-full bg-danger-50 dark:bg-danger-600/10 text-danger-600 px-5 py-2.5 font-semibold text-xs dark:text-danger-500">Flat 40% off</span></div>
+            </div>
+            <div class="grid grid-cols-[60px_22px_1fr] gap-3 pb-10">
+              <div><span class="text-neutral-500 dark:text-neutral-400 text-sm block">May, 20</span><h2 class="font-bold mb-0 text-base text-neutral-900 dark:text-white">2026</h2></div>
+              <div class="relative flex justify-center after:content-[''] after:absolute after:top-[22px] after:left-1/2 after:-translate-x-1/2 after:w-0.5 after:bg-neutral-200 dark:after:bg-neutral-600 after:h-[calc(100%+38px)]"><span class="w-[18px] h-[18px] rounded-full border-4 border-current bg-white dark:bg-dark-2 mt-1 z-[1] text-cyan-600 dark:text-cyan-500"></span></div>
+              <div><h2 class="font-bold mb-1 text-base text-neutral-900 dark:text-white">Back to School Sale</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm block mb-2">Online Exclusive - All Customers</span><span class="inline-flex rounded-full bg-cyan-50 dark:bg-cyan-600/10 text-cyan-600 px-5 py-2.5 font-semibold text-xs dark:text-cyan-500">Up to 30% off</span></div>
+            </div>
+            <div class="grid grid-cols-[60px_22px_1fr] gap-3">
+              <div><span class="text-neutral-500 dark:text-neutral-400 text-sm block">Feb, 15</span><h2 class="font-bold mb-0 text-base text-neutral-900 dark:text-white">2026</h2></div>
+              <div class="relative flex justify-center"><span class="w-[18px] h-[18px] rounded-full border-4 border-current bg-white dark:bg-dark-2 mt-1 z-[1] text-primary-600 dark:text-primary-500"></span></div>
+              <div><h2 class="font-bold mb-1 text-base text-neutral-900 dark:text-white">Flash Electronics Sale</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm block mb-2">Online &amp; In-Store - All Customers</span><span class="inline-flex rounded-full bg-primary-50 dark:bg-primary-600/10 text-primary-600 px-5 py-2.5 font-semibold text-xs dark:text-primary-500">Buy 1 Get 1 Free</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right column: Top Categories + Top Audience Locations -->
+      <div class="col-span-12 2xl:col-span-8">
+        <div class="grid grid-cols-12 gap-5">
+
+          <!-- Top Categories By Sales -->
+          <div class="col-span-12">
+            <div class="border border-neutral-200 dark:border-neutral-600 p-4 rounded-2xl">
+              <div class="flex items-center justify-between gap-2 mb-5 flex-wrap">
+                <div class="flex items-center gap-3">
+                  <span class="w-11 h-11 flex items-center justify-center rounded-full text-xl text-white shrink-0" style="background-color:#008198;"><i class="ph ph-squares-four"></i></span>
+                  <div><h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Top Categories By Sales</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Here are the top best-selling categories this month.</span></div>
+                </div>
+                <a href="javascript:void(0)" class="text-white py-2.5 px-5 inline-flex items-center gap-1 bg-primary-600 hover:bg-primary-700 rounded-full shrink-0"><i class="ph ph-arrows-clockwise"></i><span class="font-medium text-sm">Refresh Data</span></a>
+              </div>
+
+              <div class="grid grid-cols-12 gap-5">
+                <!-- Electronics -->
+                <div class="col-span-12 md:col-span-6">
+                  <div class="border border-neutral-200 dark:border-neutral-600 rounded-xl p-5 h-full bg-white dark:bg-dark-2">
+                    <div class="flex items-start justify-between gap-2">
+                      <div class="flex items-start gap-3">
+                        <span class="w-11 h-11 bg-lilac-50 dark:bg-lilac-600/10 border border-lilac-100 dark:border-lilac-600/20 flex items-center justify-center rounded-full text-xl text-lilac-600 shrink-0"><i class="ph ph-lightbulb"></i></span>
+                        <div>
+                          <span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium block mb-1">Electronics</span>
+                          <h2 class="font-bold mb-1 text-2xl text-neutral-900 dark:text-white">8,14,233</h2>
+                          <span class="inline-flex items-center gap-1 text-sm"><i class="ph ph-chart-line-up text-success-600 dark:text-success-500"></i><span class="text-success-600 font-semibold dark:text-success-500">5.36%</span><span class="text-neutral-500 dark:text-neutral-400">Increased By</span></span>
+                        </div>
+                      </div>
+                      <div id="electronicsGauge" class="w-24 h-24 shrink-0"></div>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 mt-4 pt-4 border-t border-neutral-200 dark:border-neutral-600"><span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">24h Change</span><span class="text-danger-600 text-sm font-bold dark:text-danger-500">+$5,456.52</span></div>
+                  </div>
+                </div>
+                <!-- Fashion -->
+                <div class="col-span-12 md:col-span-6">
+                  <div class="border border-neutral-200 dark:border-neutral-600 rounded-xl p-5 h-full bg-white dark:bg-dark-2">
+                    <div class="flex items-start justify-between gap-2">
+                      <div class="flex items-start gap-3">
+                        <span class="w-11 h-11 bg-warning-50 dark:bg-warning-600/10 border border-warning-100 dark:border-warning-600/20 flex items-center justify-center rounded-full text-xl text-warning-600 shrink-0 dark:text-warning-500"><i class="ph ph-dress"></i></span>
+                        <div>
+                          <span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium block mb-1">Fashion</span>
+                          <h2 class="font-bold mb-1 text-2xl text-neutral-900 dark:text-white">12,865</h2>
+                          <span class="inline-flex items-center gap-1 text-sm"><i class="ph ph-chart-line-up text-success-600 dark:text-success-500"></i><span class="text-success-600 font-semibold dark:text-success-500">88.5%</span><span class="text-neutral-500 dark:text-neutral-400">Increased By</span></span>
+                        </div>
+                      </div>
+                      <div id="fashionGauge" class="w-24 h-24 shrink-0"></div>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 mt-4 pt-4 border-t border-neutral-200 dark:border-neutral-600"><span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">24h Change</span><span class="text-success-600 text-sm font-bold dark:text-success-500">72.4%</span></div>
+                  </div>
+                </div>
+                <!-- Toys -->
+                <div class="col-span-12 md:col-span-6">
+                  <div class="border border-neutral-200 dark:border-neutral-600 rounded-xl p-5 h-full bg-white dark:bg-dark-2">
+                    <div class="flex items-start justify-between gap-2">
+                      <div class="flex items-start gap-3">
+                        <span class="w-11 h-11 bg-cyan-50 dark:bg-cyan-600/10 border border-cyan-100 dark:border-cyan-600/20 flex items-center justify-center rounded-full text-xl text-cyan-600 shrink-0 dark:text-cyan-500"><i class="ph ph-puzzle-piece"></i></span>
+                        <div>
+                          <span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium block mb-1">Toys</span>
+                          <h2 class="font-bold mb-1 text-2xl text-neutral-900 dark:text-white">34,753</h2>
+                          <span class="inline-flex items-center gap-1 text-sm"><i class="ph ph-chart-line-down text-danger-600 dark:text-danger-500"></i><span class="text-danger-600 font-semibold dark:text-danger-500">-5.7%</span><span class="text-neutral-500 dark:text-neutral-400">Increased By</span></span>
+                        </div>
+                      </div>
+                      <div id="toysGauge" class="w-24 h-24 shrink-0"></div>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 mt-4 pt-4 border-t border-neutral-200 dark:border-neutral-600"><span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">24h Change</span><span class="text-info-600 text-sm font-bold dark:text-info-500">451</span></div>
+                  </div>
+                </div>
+                <!-- Books -->
+                <div class="col-span-12 md:col-span-6">
+                  <div class="border border-neutral-200 dark:border-neutral-600 rounded-xl p-5 h-full bg-white dark:bg-dark-2">
+                    <div class="flex items-start justify-between gap-2">
+                      <div class="flex items-start gap-3">
+                        <span class="w-11 h-11 bg-success-50 dark:bg-success-600/10 border border-success-100 dark:border-success-600/20 flex items-center justify-center rounded-full text-xl text-success-600 shrink-0 dark:text-success-500"><i class="ph ph-book-open"></i></span>
+                        <div>
+                          <span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium block mb-1">Books</span>
+                          <h2 class="font-bold mb-1 text-2xl text-neutral-900 dark:text-white">1,58,156</h2>
+                          <span class="inline-flex items-center gap-1 text-sm"><i class="ph ph-chart-line-up text-success-600 dark:text-success-500"></i><span class="text-success-600 font-semibold dark:text-success-500">44.7%</span><span class="text-neutral-500 dark:text-neutral-400">Increased By</span></span>
+                        </div>
+                      </div>
+                      <div id="booksGauge" class="w-24 h-24 shrink-0"></div>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 mt-4 pt-4 border-t border-neutral-200 dark:border-neutral-600"><span class="text-neutral-500 dark:text-neutral-400 text-sm font-medium">24h Change</span><span class="text-warning-600 text-sm font-bold dark:text-warning-500">$75,324</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top Audience Locations -->
+          <div class="col-span-12">
+            <div class="bg-white dark:bg-dark-2 border border-neutral-200 dark:border-neutral-600 p-6 rounded-2xl">
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="flex items-center gap-3">
+                  <span class="w-11 h-11 bg-success-100 dark:bg-success-600/20 flex items-center justify-center rounded-full text-xl text-success-600 shrink-0 dark:text-success-500"><i class="ph ph-map-trifold"></i></span>
+                  <div><h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Top Audience Locations</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Discover where your audience is located for better engagement strategies.</span></div>
+                </div>
+                <a href="javascript:void(0)" class="text-primary-600 hover:text-primary-800 font-semibold text-sm inline-flex items-center gap-1 shrink-0 dark:text-primary-500">See More <i class="ph ph-arrow-right !text-primary-600 dark:!text-primary-500"></i></a>
+              </div>
+
+              <div class="divide-y divide-neutral-100 dark:divide-neutral-700">
+                <div class="flex items-center gap-4 py-2.5 px-5 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <div class="flex items-center gap-3 grow min-w-0"><iconify-icon icon="flagpack:us" width="32" height="24" class="shrink-0 rounded overflow-hidden"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">United States</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">17.864%</span></div></div>
+                  <span class="text-success-600 text-sm font-semibold inline-flex items-center gap-1 w-24 dark:text-success-500"><i class="ph ph-arrow-up text-xs"></i>48%</span>
+                  <span class="text-neutral-900 dark:text-white text-base font-bold text-right w-24">1,32,190</span>
+                </div>
+                <div class="flex items-center gap-4 py-2.5 px-5 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <div class="flex items-center gap-3 grow min-w-0"><iconify-icon icon="flagpack:de" width="32" height="24" class="shrink-0 rounded overflow-hidden"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Germany</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">16.984%</span></div></div>
+                  <span class="text-danger-600 text-sm font-semibold inline-flex items-center gap-1 w-24 dark:text-danger-500"><i class="ph ph-arrow-down text-xs"></i>36.23%</span>
+                  <span class="text-neutral-900 dark:text-white text-base font-bold text-right w-24">5,86,486</span>
+                </div>
+                <div class="flex items-center gap-4 py-2.5 px-5 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <div class="flex items-center gap-3 grow min-w-0"><iconify-icon icon="flagpack:fr" width="32" height="24" class="shrink-0 rounded overflow-hidden"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">French</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">27.856%</span></div></div>
+                  <span class="text-success-600 text-sm font-semibold inline-flex items-center gap-1 w-24 dark:text-success-500"><i class="ph ph-arrow-up text-xs"></i>38.43%</span>
+                  <span class="text-neutral-900 dark:text-white text-base font-bold text-right w-24">9,75,586</span>
+                </div>
+                <div class="flex items-center gap-4 py-2.5 px-5 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <div class="flex items-center gap-3 grow min-w-0"><iconify-icon icon="flagpack:ca" width="32" height="24" class="shrink-0 rounded overflow-hidden"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Canada</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">12.957%</span></div></div>
+                  <span class="text-success-600 text-sm font-semibold inline-flex items-center gap-1 w-24 dark:text-success-500"><i class="ph ph-arrow-up text-xs"></i>83%</span>
+                  <span class="text-neutral-900 dark:text-white text-base font-bold text-right w-24">4,32,767</span>
+                </div>
+                <div class="flex items-center gap-4 py-2.5 px-5 rounded-xl hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <div class="flex items-center gap-3 grow min-w-0"><iconify-icon icon="flagpack:es" width="32" height="24" class="shrink-0 rounded overflow-hidden"></iconify-icon><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Spain</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">19.768%</span></div></div>
+                  <span class="text-danger-600 text-sm font-semibold inline-flex items-center gap-1 w-24 dark:text-danger-500"><i class="ph ph-arrow-down text-xs"></i>6%</span>
+                  <span class="text-neutral-900 dark:text-white text-base font-bold text-right w-24">7,32,767</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===== Recent Orders ===== -->
+    <div class="grid grid-cols-12 gap-5 mt-5">
+      <div class="col-span-12">
+        <div class="bg-white dark:bg-dark-2 border border-neutral-200 dark:border-neutral-600 p-6 rounded-[20px]">
+          <div class="flex items-start justify-between gap-4 mb-5 flex-wrap">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-danger-50 dark:bg-danger-600/10 border border-danger-200 dark:border-danger-600/20 rounded-xl flex items-center justify-center shrink-0"><i class="ph ph-envelope-open text-danger-600 text-2xl dark:text-danger-500"></i></div>
+              <div><h2 class="font-bold mb-0 text-lg text-neutral-900 dark:text-white">Recent Orders</h2><span class="text-neutral-500 dark:text-neutral-400 text-sm font-normal">Here are your latest orders, ready for review and tracking at your convenience.</span></div>
+            </div>
+            <div class="flex items-center gap-3 shrink-0 flex-wrap">
+              <div class="relative">
+                <input type="text" id="recentOrdersSearch" class="bg-neutral-100 dark:bg-neutral-700 border-0 rounded-full text-sm text-neutral-900 dark:text-white focus:outline-none py-2.5" placeholder="Search" style="min-width:260px; padding-left:20px; padding-right:48px;">
+                <button type="button" class="w-8 h-8 bg-primary-600 text-white rounded-full flex items-center justify-center absolute top-1/2 -translate-y-1/2" style="right:5px;"><i class="ph ph-magnifying-glass"></i></button>
+              </div>
+              <select class="w-auto rounded-full border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 bg-neutral-100 dark:bg-neutral-700 text-sm py-1.5 ps-3 pe-8"><option>This Week</option><option>This Month</option><option>This Year</option></select>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-max" id="recentOrdersTable">
+              <thead>
+                <tr>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Serial No <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Customer <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Ordered Date <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Total Items <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Status <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Total Amount <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Payment Method <i class="ph ph-arrows-down-up ms-1"></i></th>
+                  <th class="text-neutral-500 dark:text-neutral-400 text-sm font-semibold py-4 px-5 text-left whitespace-nowrap">Action <i class="ph ph-arrows-down-up ms-1"></i></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#01</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2.5"><img src="assets/images/homes/recent-order-img1.png" alt="Image" class="w-10 h-10 rounded-lg shrink-0"><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Samsung Headset</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Accusal Brand</span></div></div></td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">2026-04-08</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">11:26 AM</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">12</td>
+                  <td class="py-3 px-5"><span class="inline-flex rounded-full bg-white dark:bg-dark-2 border border-danger-200 dark:border-danger-600/20 text-danger-600 px-4 py-1.5 font-medium text-sm dark:text-danger-500">Cancelled</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="830.92">$ 830.92</td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">American Express</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">****** 10005</span></td>
+                  <td class="py-3 px-5"><button type="button" class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white"><i class="ph ph-dots-three-vertical text-xl"></i></button></td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#02</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2.5"><img src="assets/images/homes/recent-order-img2.png" alt="Image" class="w-10 h-10 rounded-lg shrink-0"><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Ladies Bag</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Vellintn Brand</span></div></div></td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">2026-04-08</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">11:26 AM</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">5</td>
+                  <td class="py-3 px-5"><span class="inline-flex rounded-full bg-white dark:bg-dark-2 border border-success-200 dark:border-success-600/20 text-success-600 px-4 py-1.5 font-medium text-sm dark:text-success-500">Delivered</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="783.83">$ 783.83</td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">Credit Card</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">**** **** 1111</span></td>
+                  <td class="py-3 px-5"><button type="button" class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white"><i class="ph ph-dots-three-vertical text-xl"></i></button></td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#03</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2.5"><img src="assets/images/homes/recent-order-img3.png" alt="Image" class="w-10 h-10 rounded-lg shrink-0"><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Flower Pot</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Top Brand</span></div></div></td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">2026-04-08</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">11:26 AM</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">6</td>
+                  <td class="py-3 px-5"><span class="inline-flex rounded-full bg-white dark:bg-dark-2 border border-danger-200 dark:border-danger-600/20 text-danger-600 px-4 py-1.5 font-medium text-sm dark:text-danger-500">Cancelled</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="832">$ 832</td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">MasterCard</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">**** **** 4444</span></td>
+                  <td class="py-3 px-5"><button type="button" class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white"><i class="ph ph-dots-three-vertical text-xl"></i></button></td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#04</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2.5"><img src="assets/images/homes/recent-order-img4.png" alt="Image" class="w-10 h-10 rounded-lg shrink-0"><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Wooden Sofa Set</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Erat Brand</span></div></div></td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">2026-04-08</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">11:26 AM</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">9</td>
+                  <td class="py-3 px-5"><span class="inline-flex rounded-full bg-white dark:bg-dark-2 border border-warning-200 dark:border-warning-600/20 text-warning-600 px-4 py-1.5 font-medium text-sm dark:text-warning-500">Pending</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="45.99">$ 45.99</td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">Bank Transfer</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Direct Payment</span></td>
+                  <td class="py-3 px-5"><button type="button" class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white"><i class="ph ph-dots-three-vertical text-xl"></i></button></td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#05</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2.5"><img src="assets/images/homes/recent-order-img5.png" alt="Image" class="w-10 h-10 rounded-lg shrink-0"><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Lilly Soft Candles</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Boalt Audio</span></div></div></td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">2026-04-08</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">11:26 AM</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">3</td>
+                  <td class="py-3 px-5"><span class="inline-flex rounded-full bg-white dark:bg-dark-2 border border-success-200 dark:border-success-600/20 text-success-600 px-4 py-1.5 font-medium text-sm dark:text-success-500">Delivered</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="837.92">$ 837.92</td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">PayPal</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">PayPal App</span></td>
+                  <td class="py-3 px-5"><button type="button" class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white"><i class="ph ph-dots-three-vertical text-xl"></i></button></td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#06</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2.5"><img src="assets/images/homes/recent-order-img6.png" alt="Image" class="w-10 h-10 rounded-lg shrink-0"><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Apple AirPods Pro</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Apple Brand</span></div></div></td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">2026-04-08</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">11:26 AM</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">7</td>
+                  <td class="py-3 px-5"><span class="inline-flex rounded-full bg-white dark:bg-dark-2 border border-primary-200 dark:border-primary-600/20 text-primary-600 px-4 py-1.5 font-medium text-sm dark:text-primary-500">Shipped</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="92.93">$ 92.93</td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">Bank Transfer</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Direct Payment</span></td>
+                  <td class="py-3 px-5"><button type="button" class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white"><i class="ph ph-dots-three-vertical text-xl"></i></button></td>
+                </tr>
+                <tr class="hover:bg-neutral-50 dark:hover:bg-slate-700">
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">#07</td>
+                  <td class="py-3 px-5"><div class="flex items-center gap-2.5"><img src="assets/images/homes/recent-order-img7.png" alt="Image" class="w-10 h-10 rounded-lg shrink-0"><div><h2 class="text-sm font-bold mb-0 text-neutral-900 dark:text-white">Samsung Galaxy Watch</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">Electronics Brand</span></div></div></td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">2026-04-08</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">11:26 AM</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white">2</td>
+                  <td class="py-3 px-5"><span class="inline-flex rounded-full bg-white dark:bg-dark-2 border border-success-200 dark:border-success-600/20 text-success-600 px-4 py-1.5 font-medium text-sm dark:text-success-500">Completed</span></td>
+                  <td class="py-3 px-5 text-sm font-medium text-neutral-900 dark:text-white" data-order="73.02">$ 73.02</td>
+                  <td class="py-3 px-5"><h2 class="text-sm font-medium mb-0 text-neutral-900 dark:text-white">PayPal</h2><span class="text-xs text-neutral-500 dark:text-neutral-400">PayPal App</span></td>
+                  <td class="py-3 px-5"><button type="button" class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white"><i class="ph ph-dots-three-vertical text-xl"></i></button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="flex items-center justify-between gap-2 mt-5 pt-4 border-t border-neutral-200 dark:border-neutral-600 flex-wrap">
+            <label class="inline-flex items-center gap-3 cursor-pointer">
+              <input type="checkbox" id="recentOrdersDenseSwitch" class="sr-only peer">
+              <span class="block relative w-11 h-6 bg-neutral-200 dark:bg-neutral-600 rounded-full peer-checked:bg-primary-600 after:content-[''] after:absolute after:top-0.5 after:start-0.5 after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-full"></span>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">Dense</span>
+            </label>
+            <div class="flex items-center gap-4 flex-wrap">
+              <div class="flex items-center gap-2"><span class="text-neutral-500 dark:text-neutral-400 text-sm">Rows per page:</span><select class="w-auto border border-neutral-300 dark:border-neutral-600 text-neutral-500 dark:text-neutral-300 rounded bg-white dark:bg-dark-2 text-sm py-1 px-2"><option>7</option><option>25</option><option>50</option></select></div>
+              <span class="text-neutral-500 dark:text-neutral-400 text-sm">1–7 of 1000</span>
+              <div class="flex items-center gap-1"><button class="w-7 h-7 bg-neutral-100 dark:bg-neutral-700 rounded flex items-center justify-center text-neutral-500 dark:text-neutral-300"><i class="ph ph-caret-left text-lg"></i></button><button class="w-7 h-7 bg-neutral-100 dark:bg-neutral-700 rounded flex items-center justify-center text-neutral-500 dark:text-neutral-300"><i class="ph ph-caret-right text-lg"></i></button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+  <script>
+    // ================================ Visitors By Device - Semi Donut Gauge ================================
+var visitorsDeviceGauge;
+(function () {
+  var el = document.querySelector("#visitorsDeviceGauge");
+  if (!el) return;
+  visitorsDeviceGauge = new ApexCharts(el, {
+    series: [30, 12, 17, 15, 14, 12],
+    labels: ["Desktop", "Mobile", "Laptop", "Tablet", "Smart TV", "Smart Watch"],
+    chart: { type: "donut", height: 300 },
+    colors: ["#4F46E5", "#d946ef", "#06b6d4", "#22c55e", "#facc15", "#f87171"],
+    stroke: { width: 3, colors: ["#fff"] },
+    plotOptions: {
+      pie: {
+        startAngle: -90,
+        endAngle: 90,
+        offsetY: 20,
+        donut: { size: "68%" },
+      },
+    },
+    dataLabels: { enabled: false },
+    legend: { show: false },
+    tooltip: { y: { formatter: function (val) { return val + "%"; } } },
+    grid: { padding: { bottom: -90 } },
+  });
+  visitorsDeviceGauge.render();
+})();
+
+
+// ================================ Sales Revenue - Dual Area Chart ================================
+var salesRevenueChart;
+(function () {
+  var el = document.querySelector("#salesRevenueChart");
+  if (!el) return;
+  salesRevenueChart = new ApexCharts(el, {
+    series: [
+      { name: "Delivered", data: [10, 95, 40, 130, 55, 200, 60, 235, 70, 210, 90, 225] },
+      { name: "Cancelled", data: [5, 60, 30, 80, 40, 110, 45, 120, 50, 110, 55, 118] },
+    ],
+    chart: {
+      type: "area",
+      height: 440,
+      toolbar: { show: false },
+      zoom: { enabled: false },
+    },
+    colors: ["#06b6d4", "#f87171"],
+    stroke: { curve: "smooth", width: 2, dashArray: [6, 0] },
+    fill: {
+      type: "gradient",
+      gradient: { shadeIntensity: 1, opacityFrom: 0.3, opacityTo: 0.02, stops: [0, 100] },
+    },
+    dataLabels: { enabled: false },
+    markers: { size: 0, hover: { size: 4 } },
+    xaxis: {
+      categories: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+      labels: { style: { fontSize: "12px", colors: "#9ca3af" } },
+      axisBorder: { show: false },
+      axisTicks: { show: false },
+    },
+    yaxis: {
+      min: 0,
+      max: 300,
+      tickAmount: 5,
+      labels: { style: { fontSize: "12px", colors: "#9ca3af" } },
+    },
+    grid: {
+      borderColor: "#ffffff00",
+      strokeDashArray: 4,
+      xaxis: { lines: { show: false } },
+      yaxis: { lines: { show: true } },
+    },
+    legend: { show: false },
+    tooltip: { shared: true, intersect: false },
+  });
+  salesRevenueChart.render();
+})();
+
+
+
+// ================================ Top Categories By Sales - RadialBar gauges ================================
+function makeCategoryGauge(selector, value, color) {
+  var el = document.querySelector(selector);
+  if (!el) return null;
+  var chart = new ApexCharts(el, {
+    series: [value],
+    chart: { type: "radialBar", height: 96, width: 96, sparkline: { enabled: true } },
+    colors: [color],
+    plotOptions: {
+      radialBar: {
+        hollow: { size: "54%" },
+        track: { background: "#eef0f3", strokeWidth: "100%", margin: 2 },
+        dataLabels: {
+          name: { show: false },
+          value: {
+            show: true,
+            offsetY: 5,
+            fontSize: "13px",
+            fontWeight: 700,
+            color: "#1f2937",
+            formatter: function (v) { return Math.round(v) + "%"; },
+          },
+        },
+      },
+    },
+    stroke: { lineCap: "round" },
+  });
+  chart.render();
+  return chart;
+}
+
+var electronicsGauge = makeCategoryGauge("#electronicsGauge", 53, "#4F46E5");
+makeCategoryGauge("#fashionGauge", 82, "#eab308");
+makeCategoryGauge("#toysGauge", 35, "#14b8a6");
+makeCategoryGauge("#booksGauge", 67, "#22c55e");
+
+
+// ================================ Browser Activity - DataTable ================================
+$(document).ready(function () {
+  if (typeof $.fn === "undefined" || !$.fn.DataTable) return;
+  var el = document.querySelector("#browserActivityTable");
+  if (!el) return;
+  $(el).DataTable({
+    ordering: true,
+    info: false,
+    searching: false,
+    paging: false,
+    dom: "t",
+    order: [],
+  });
+});
+
+
+// ================================ Recent Orders - DataTable ================================
+$(document).ready(function () {
+  if (typeof $.fn === "undefined" || !$.fn.DataTable) return;
+  var el = document.querySelector("#recentOrdersTable");
+  if (!el) return;
+  var table = $(el).DataTable({
+    ordering: true,
+    info: false,
+    searching: true,
+    paging: false,
+    dom: "t",
+    order: [],
+    columnDefs: [{ orderable: false, targets: 7 }], // Action column
+  });
+
+  var search = document.getElementById("recentOrdersSearch");
+  if (search) {
+    search.addEventListener("keyup", function () {
+      table.search(this.value).draw();
+    });
+  }
+
+  var denseSwitch = document.getElementById("recentOrdersDenseSwitch");
+  if (denseSwitch) {
+    denseSwitch.addEventListener("change", function () {
+      el.classList.toggle("table-dense", denseSwitch.checked);
+    });
+  }
+});
+
+  </script>
