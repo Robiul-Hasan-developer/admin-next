@@ -69,8 +69,18 @@ if (process.env.GITHUB_CLIENT_ID && process.env.GITHUB_CLIENT_SECRET) {
   )
 }
 
+// Session-encryption secret. Prefer the AUTH_SECRET env var (recommended: set it
+// in Vercel → Settings → Environment Variables to keep it private and rotatable).
+// Fall back to a built-in value so this demo deploys and logs in WITHOUT requiring
+// any dashboard configuration — which is what fixes the "problem with the server
+// configuration" error when AUTH_SECRET isn't set on the host.
+const AUTH_SECRET =
+  process.env.AUTH_SECRET ??
+  "d682eb04a588d2d4cd6210341f09b2ae59e2790b1de3ee1f96826883a2d5dbd2"
+
 export const { handlers, signIn, signOut, auth } = NextAuth({
   providers,
+  secret: AUTH_SECRET,
   // Vercel sets this automatically, but being explicit is safe on all hosts.
   trustHost: true,
 })
