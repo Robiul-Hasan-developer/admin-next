@@ -6,9 +6,9 @@ import { ArrowDownSquare, ArrowLeftSquare, ArrowRightSquare, ArrowUpSquare } fro
 import type { Metadata } from "next";
 
 const metadata: Metadata = {
-  title: "Buttons & Interactive Controls | WowDash Admin Dashboard",
+  title: "Buttons & Interactive Controls | Admina Admin Dashboard",
   description:
-    "Discover various button styles, sizes, and interactive controls in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+    "Discover various button styles, sizes, and interactive controls in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 

@@ -15,9 +15,9 @@ import StaticCard from "@/app/(dashboard)/(homes)/investment/components/static-c
 import DailySalesCard from "@/app/(dashboard)/(homes)/ecommerce/component/daily-sales-card";
 
 const metadata: Metadata = {
-    title: "Widgets & Dashboard Components | WowDash Admin Dashboard",
+    title: "Widgets & Dashboard Components | Admina Admin Dashboard",
     description:
-        "Explore customizable widgets and dashboard components to display key information in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+        "Explore customizable widgets and dashboard components to display key information in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const LineChartPage = () => {

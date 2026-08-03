@@ -17,11 +17,15 @@ const NotificationDropdown = () => {
       <DropdownMenuTrigger asChild>
         <Button
           size="icon"
+          variant="outline"
           className={cn(
-            "rounded-[50%] text-neutral-900 sm:w-10 sm:h-10 w-8 h-8 bg-gray-200/75 hover:bg-slate-200 focus-visible:ring-0 dark:bg-slate-700 dark:hover:bg-slate-600 border-0 cursor-pointer data-[state=open]:bg-gray-300 dark:data-[state=open]:bg-slate-600"
+            "relative rounded-full sm:w-10 sm:h-10 w-9 h-9 border border-gray-200 dark:border-slate-600 bg-white dark:bg-[#273142] text-neutral-600 dark:text-neutral-300 hover:bg-gray-50 dark:hover:bg-slate-700 hover:text-primary dark:hover:text-primary shadow-none focus-visible:ring-0 cursor-pointer data-[state=open]:bg-gray-100 dark:data-[state=open]:bg-slate-600 data-[state=open]:text-primary"
           )}
         >
-          <Bell className="h-[5.2rem] w-[5.2rem]" />
+          <Bell className="h-[1.15rem] w-[1.15rem]" />
+          <span className="absolute -top-1 -end-1 min-w-[18px] h-[18px] px-1 flex items-center justify-center rounded-full bg-red-500 text-white text-[10px] font-semibold leading-none ring-2 ring-white dark:ring-[#273142]">
+            2
+          </span>
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent className="sm:w-[400px] max-h-[unset] me-6 p-0 rounded-2xl overflow-hidden shadow-lg block">

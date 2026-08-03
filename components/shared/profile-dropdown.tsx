@@ -7,42 +7,39 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { cn } from "@/lib/utils";
 import userImg from "@/public/assets/images/user.png";
-import { Mail, Settings, User } from "lucide-react";
+import { ChevronDown, Mail, Settings, User } from "lucide-react";
 import { useSession } from "next-auth/react";
 import Image from "next/image";
 import Link from "next/link";
 
 const ProfileDropdown = () => {
   const { data: session } = useSession();
-  console.log("session", session?.user?.image);
+  const name =
+    session?.user?.image && session?.user?.name ? session.user.name : "Robert Fox";
 
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
         <Button
-          variant="outline"
-          size="icon"
+          variant="ghost"
           className={cn(
-            "rounded-full sm:w-10 sm:h-10 w-8 h-8 bg-gray-200/75 hover:bg-slate-200 focus-visible:ring-0 dark:bg-slate-700 dark:hover:bg-slate-600 border-0 cursor-pointer data-[state=open]:bg-gray-300 data-[state=open]:ring-4 data-[state=open]:ring-slate-300 dark:data-[state=open]:ring-slate-500 dark:data-[state=open]:bg-slate-600"
+            "flex items-center gap-2 h-auto ps-1 pe-2 py-1 rounded-full hover:bg-gray-50 dark:hover:bg-slate-700 focus-visible:ring-0 cursor-pointer data-[state=open]:bg-gray-100 dark:data-[state=open]:bg-slate-600"
           )}
         >
-          {session?.user?.image ? (
-            <Image
-              src={session?.user?.image}
-              className="rounded-full"
-              width={40}
-              height={40}
-              alt={session?.user?.name ?? "User profile"}
-            />
-          ) : (
-            <Image
-              src={userImg}
-              className="rounded-full"
-              width={40}
-              height={40}
-              alt={"User profile"}
-            />
-          )}
+          <Image
+            src={session?.user?.image ?? userImg}
+            className="rounded-full w-9 h-9 object-cover shrink-0"
+            width={36}
+            height={36}
+            alt={name}
+          />
+          <span className="hidden sm:flex flex-col items-start leading-tight text-start">
+            <span className="text-sm font-semibold text-neutral-900 dark:text-white">
+              {name}
+            </span>
+            <span className="text-xs text-neutral-500 dark:text-neutral-300">Admin</span>
+          </span>
+          <ChevronDown className="hidden sm:block w-4 h-4 text-neutral-500 dark:text-neutral-300 shrink-0" />
         </Button>
       </DropdownMenuTrigger>
 
@@ -54,9 +51,7 @@ const ProfileDropdown = () => {
         <div className="py-3 px-4 rounded-lg bg-primary/10 dark:bg-primar flex items-center justify-between">
           <div>
             <h6 className="text-lg text-neutral-900 dark:text-white font-semibold mb-0">
-              {session?.user?.image && session?.user?.name
-                ? session?.user?.name
-                : "Robiul Hasan"}
+              {name}
             </h6>
             <span className="text-sm text-neutral-500 dark:text-neutral-300">
               Admin

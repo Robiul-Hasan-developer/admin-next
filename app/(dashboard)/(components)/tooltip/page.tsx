@@ -11,9 +11,9 @@ import { CircleHelp } from "lucide-react";
 import type { Metadata } from "next";
 
 const metadata: Metadata = {
-  title: "Tooltips & Hover Information | WowDash Admin Dashboard",
+  title: "Tooltips & Hover Information | Admina Admin Dashboard",
   description:
-    "Enhance user experience with customizable tooltips and hover-based information displays in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+    "Enhance user experience with customizable tooltips and hover-based information displays in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const TypographyPage = () => {

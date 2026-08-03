@@ -13,9 +13,9 @@ import TopPerformingCard from "./components/top-performing-card";
 import TransactionsCard from "./components/transactions-card";
 
 export const metadata: Metadata = {
-  title: "CRM Dashboard | WowDash Admin Panel",
+  title: "CRM Dashboard | Admina Admin Panel",
   description:
-    "Track leads, deals, revenue, sales overview, lead sources, campaigns, and top performers with the CRM Dashboard in WowDash.",
+    "Track leads, deals, revenue, sales overview, lead sources, campaigns, and top performers with the CRM Dashboard in Admina.",
 };
 
 const CrmPage = () => {

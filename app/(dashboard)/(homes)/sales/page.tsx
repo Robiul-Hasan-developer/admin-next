@@ -15,9 +15,9 @@ import UpcomingSalesCard from "./components/upcoming-sales-card";
 import VisitorsByDeviceCard from "./components/visitors-by-device-card";
 
 export const metadata: Metadata = {
-  title: "Sales Dashboard | WowDash Admin Panel",
+  title: "Sales Dashboard | Admina Admin Panel",
   description:
-    "Track sales, revenue, visitors by device, top categories, audience locations, and recent orders with the Sales Dashboard in WowDash.",
+    "Track sales, revenue, visitors by device, top categories, audience locations, and recent orders with the Sales Dashboard in Admina.",
 };
 
 const SalesPage = () => {

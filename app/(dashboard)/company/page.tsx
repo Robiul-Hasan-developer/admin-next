@@ -13,9 +13,9 @@ import type { Metadata } from "next";
 import { saveProfileAction } from "./actions";
 
 const metadata: Metadata = {
-    title: "Company Profile & Details | WowDash Admin Dashboard",
+    title: "Company Profile & Details | Admina Admin Dashboard",
     description:
-        "View and manage company profiles, business details, and related information in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+        "View and manage company profiles, business details, and related information in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const ViewProfile = () => {

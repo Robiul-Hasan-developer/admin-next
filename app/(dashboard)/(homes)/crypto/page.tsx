@@ -7,9 +7,9 @@ import DashboardHeader from "./components/dashboard-header";
 import StatCards from "./components/stat-cards";
 
 export const metadata: Metadata = {
-  title: "Crypto Dashboard | WowDash Admin Panel",
+  title: "Crypto Dashboard | Admina Admin Panel",
   description:
-    "Monitor your crypto portfolio, trading bots, asset allocation, DeFi yield, and trade history with the Crypto Dashboard in WowDash.",
+    "Monitor your crypto portfolio, trading bots, asset allocation, DeFi yield, and trade history with the Crypto Dashboard in Admina.",
 };
 
 const CryptoPage = () => {

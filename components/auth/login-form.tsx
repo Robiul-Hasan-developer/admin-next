@@ -33,7 +33,7 @@ const LoginForm = () => {
   const form = useForm<z.infer<typeof loginSchema>>({
     resolver: zodResolver(loginSchema),
     defaultValues: {
-      email: 'wowdash@gmail.com',
+      email: 'admina@gmail.com',
       password: 'Pa$$w0rd!',
     },
   })

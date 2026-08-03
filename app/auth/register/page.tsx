@@ -8,9 +8,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 const metadata: Metadata = {
-  title: "Cards & Content Containers | WowDash Admin Dashboard",
+  title: "Cards & Content Containers | Admina Admin Dashboard",
   description:
-    "Showcase versatile card components and content containers for organized layout in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+    "Showcase versatile card components and content containers for organized layout in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const forgotPassImage: StaticImg = {

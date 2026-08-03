@@ -20,12 +20,13 @@ export function ModeToggle() {
       <DropdownMenuTrigger asChild>
         <Button
           size="icon"
+          variant="outline"
           className={cn(
-            "rounded-[50%] text-neutral-900 sm:w-10 sm:h-10 w-8 h-8 bg-gray-200/75 hover:bg-gray-200 focus-visible:ring-0 dark:bg-slate-700 dark:hover:bg-slate-600 border-0 cursor-pointer data-[state=open]:bg-gray-300 dark:data-[state=open]:bg-slate-600"
+            "rounded-full sm:w-10 sm:h-10 w-9 h-9 border border-gray-200 dark:border-slate-600 bg-white dark:bg-[#273142] text-neutral-600 dark:text-neutral-300 hover:bg-gray-50 dark:hover:bg-slate-700 hover:text-primary dark:hover:text-primary shadow-none focus-visible:ring-0 cursor-pointer data-[state=open]:bg-gray-100 dark:data-[state=open]:bg-slate-600 data-[state=open]:text-primary"
           )}
         >
-          <Sun className="h-[1.2rem] w-[1.2rem] rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
-          <Moon className="absolute h-[1.2rem] w-[1.2rem] rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
+          <Moon className="h-[1.15rem] w-[1.15rem] rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
+          <Sun className="absolute h-[1.15rem] w-[1.15rem] rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
           <span className="sr-only">Toggle theme</span>
         </Button>
       </DropdownMenuTrigger>

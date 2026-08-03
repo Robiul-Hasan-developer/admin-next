@@ -8,9 +8,9 @@ import type { Metadata } from "next";
 import { useState } from "react";
 
 const metadata: Metadata = {
-  title: "Switches & Toggle Controls | WowDash Admin Dashboard",
+  title: "Switches & Toggle Controls | Admina Admin Dashboard",
   description:
-    "Manage and customize switch and toggle controls for interactive settings in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+    "Manage and customize switch and toggle controls for interactive settings in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const TypographyPage = () => {

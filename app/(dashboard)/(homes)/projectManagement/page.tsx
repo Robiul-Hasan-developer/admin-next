@@ -14,9 +14,9 @@ import TodoListCard from "./components/todo-list-card";
 import WorkingScheduleCard from "./components/working-schedule-card";
 
 export const metadata: Metadata = {
-  title: "Project Management Dashboard | WowDash Admin Panel",
+  title: "Project Management Dashboard | Admina Admin Panel",
   description:
-    "Manage projects, roadmaps, team members, schedules, tasks, and analytics with the Project Management Dashboard in WowDash.",
+    "Manage projects, roadmaps, team members, schedules, tasks, and analytics with the Project Management Dashboard in Admina.",
 };
 
 const ProjectManagementPage = () => {

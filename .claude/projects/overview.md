@@ -1,4 +1,4 @@
-# Project Overview — WowDash (Admina) Admin Dashboard
+# Project Overview — Admina Admin Dashboard
 
 > Source of truth for "what this project is". Derived directly from the codebase on 2026-07-23.
 > If a fact here conflicts with the code, the code wins — update this file.
@@ -11,8 +11,8 @@ plus utility pages (Email, Chat, Calendar, Wallet, Marketplace, Profile, Users, 
 Component showcases). All data is **hard-coded mock data** inside components — there is no backend
 or database (see [architecture.md](./architecture.md)).
 
-`package.json` name: `wowdash-next-typescript-shadcn`. Deployed target (per `app/layout.tsx`
-metadata): `wowdash-nextjs-typescript-shadcn-5fu5.vercel.app`.
+`package.json` name: `admina-next-typescript-shadcn`. Deployed target (per `app/layout.tsx`
+metadata): `admina-nextjs-typescript-shadcn-5fu5.vercel.app`.
 
 ## Tech stack (verified from package.json)
 

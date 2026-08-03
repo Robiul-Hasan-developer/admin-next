@@ -9,9 +9,9 @@ import LatestInvestmentCard from "./components/latest-investment-card";
 import PortfolioPerformanceCard from "./components/portfolio-performance-card";
 
 export const metadata: Metadata = {
-  title: "Investment Dashboard | WowDash Admin Panel",
+  title: "Investment Dashboard | Admina Admin Panel",
   description:
-    "Track your investment portfolio, ROI, profit/loss, portfolio performance, investment locations, and latest investments with the Investment Dashboard in WowDash.",
+    "Track your investment portfolio, ROI, profit/loss, portfolio performance, investment locations, and latest investments with the Investment Dashboard in Admina.",
 };
 
 const InvestmentPage = () => {

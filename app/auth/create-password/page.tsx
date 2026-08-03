@@ -8,9 +8,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 const metadata: Metadata = {
-  title: "Create Password & Account Security | WowDash Admin Dashboard",
+  title: "Create Password & Account Security | Admina Admin Dashboard",
   description:
-    "Set up and manage secure passwords for your account in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+    "Set up and manage secure passwords for your account in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const forgotPassImage: StaticImg = {

@@ -7,9 +7,9 @@ import { Suspense } from "react";
 import ChatBox from "./components/chat-box";
 
 const metadata: Metadata = {
-    title: "Real-Time Chat & Messaging | WowDash Admin Dashboard",
+    title: "Real-Time Chat & Messaging | Admina Admin Dashboard",
     description:
-        "Engage in seamless real-time conversations and manage messages efficiently in the WowDash Admin Dashboard built with Next.js, Tailwind CSS, and shadcn UI.",
+        "Engage in seamless real-time conversations and manage messages efficiently in the Admina Admin Dashboard built with Next.js, Tailwind CSS, and shadcn UI.",
 };
 
 

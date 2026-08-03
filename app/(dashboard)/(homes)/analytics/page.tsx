@@ -22,9 +22,9 @@ import UserByDeviceCard from "./components/user-by-device-card";
 import VisitsByCountryCard from "./components/visits-by-country-card";
 
 export const metadata: Metadata = {
-  title: "Analytics Dashboard | WowDash Admin Panel",
+  title: "Analytics Dashboard | Admina Admin Panel",
   description:
-    "Track visitors, sessions, traffic sources, audience, and performance analytics with the Analytics Dashboard in WowDash.",
+    "Track visitors, sessions, traffic sources, audience, and performance analytics with the Analytics Dashboard in Admina.",
 };
 
 const AnalyticsPage = () => {

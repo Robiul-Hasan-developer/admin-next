@@ -8,9 +8,9 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import type { Metadata } from "next";
 
 const metadata: Metadata = {
-    title: "View Profile & User Details | WowDash Admin Dashboard",
+    title: "View Profile & User Details | Admina Admin Dashboard",
     description:
-        "Access detailed user profiles and personal information in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+        "Access detailed user profiles and personal information in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const ViewProfile = () => {

@@ -3,8 +3,6 @@ import User1 from "@/public/assets/images/users/user1.png";
 import User2 from "@/public/assets/images/users/user2.png";
 import User3 from "@/public/assets/images/users/user3.png";
 import User4 from "@/public/assets/images/users/user4.png";
-import User5 from "@/public/assets/images/users/user5.png";
-import User6 from "@/public/assets/images/users/user6.png";
 import { ArrowRight, History } from "lucide-react";
 import Image, { type StaticImageData } from "next/image";
 
@@ -20,8 +18,6 @@ const rows: BidRow[] = [
   { name: "Guy Hawkins", email: "info@demo.com", amount: "456.75 ETH", avatar: User2 },
   { name: "Cody Fisher", email: "info@demo.com", amount: "2,450.00 ETH", avatar: User3 },
   { name: "Dianne Russell", email: "info@demo.com", amount: "415.00 ETH", avatar: User4 },
-  { name: "Wade Warren", email: "info@demo.com", amount: "812.99 ETH", avatar: User5 },
-  { name: "Albert Flores", email: "info@demo.com", amount: "712.99 ETH", avatar: User6 },
 ];
 
 const HistoryOfBidsCard = () => {

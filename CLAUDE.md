@@ -1,4 +1,4 @@
-# CLAUDE.md — WowDash (Admina) Admin Dashboard
+# CLAUDE.md — Admina Admin Dashboard
 
 Project-aware guide for Claude Code. This file is the entry point; detailed docs live in
 `.claude/projects/` and task recipes in `.claude/skills/`.

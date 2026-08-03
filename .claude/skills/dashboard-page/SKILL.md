@@ -1,6 +1,6 @@
 ---
 name: dashboard-page
-description: Scaffold a new dashboard page (route) in this WowDash/Admina Next.js App Router project. Use when the user asks to add a new page, route, or dashboard variant under app/(dashboard). Follows the project's breadcrumb + Suspense + 12-column grid + colocated-components convention.
+description: Scaffold a new dashboard page (route) in this Admina Next.js App Router project. Use when the user asks to add a new page, route, or dashboard variant under app/(dashboard). Follows the project's breadcrumb + Suspense + 12-column grid + colocated-components convention.
 ---
 
 # Create a dashboard page
@@ -28,7 +28,7 @@ import { Suspense } from 'react';
 import ExampleCard from './components/example-card';
 
 export const metadata: Metadata = {
-  title: "<Page> | WowDash Admin Panel",
+  title: "<Page> | Admina Admin Panel",
   description: "<one concise sentence>",
 };
 

@@ -42,7 +42,7 @@ const RecentActivityTableSassContents: RecentActivityItem[] = [
         transactionId: "9562415412263",
         amount: "$29.00",
         payment: "Bank",
-        date: "24 Jun 2024",
+        date: "24 Jun 2026",
         status: { label: "Paid", type: "success" },
     },
     {
@@ -54,7 +54,7 @@ const RecentActivityTableSassContents: RecentActivityItem[] = [
         transactionId: "8745963214785",
         amount: "$120.50",
         payment: "PayPal",
-        date: "05 Jul 2024",
+        date: "05 Jul 2026",
         status: { label: "Pending", type: "warning" },
     },
     {
@@ -66,7 +66,7 @@ const RecentActivityTableSassContents: RecentActivityItem[] = [
         transactionId: "6321457896521",
         amount: "$75.99",
         payment: "Credit Card",
-        date: "18 Jul 2024",
+        date: "18 Jul 2026",
         status: { label: "Failed", type: "danger" },
     },
     {
@@ -78,7 +78,7 @@ const RecentActivityTableSassContents: RecentActivityItem[] = [
         transactionId: "4578963258741",
         amount: "$210.00",
         payment: "Stripe",
-        date: "30 Jul 2024",
+        date: "30 Jul 2026",
         status: { label: "In Progress", type: "info" },
     },
     {
@@ -90,7 +90,7 @@ const RecentActivityTableSassContents: RecentActivityItem[] = [
         transactionId: "7896541239874",
         amount: "$340.75",
         payment: "Bank Transfer",
-        date: "12 Aug 2024",
+        date: "12 Aug 2026",
         status: { label: "Paid", type: "success" },
     },
 ];

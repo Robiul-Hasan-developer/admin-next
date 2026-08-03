@@ -18,7 +18,7 @@ interface coursesTableContent {
 
 const coursesContents: coursesTableContent[] = [
     {
-        registered: "30 Jun 2024",
+        registered: "30 Jun 2026",
         instructors: "Ronald Richards",
         usersTitle: "3d Illustration & Art Design",
         usersLesson: "34 Lessons",
@@ -26,7 +26,7 @@ const coursesContents: coursesTableContent[] = [
         price: "$29.00",
     },
     {
-        registered: "13 Jun 2024",
+        registered: "13 Jun 2026",
         instructors: "Jerome Bell",
         usersTitle: "3dAdvanced JavaScript Development",
         usersLesson: "20 Lessons",
@@ -34,7 +34,7 @@ const coursesContents: coursesTableContent[] = [
         price: "$12.00",
     },
     {
-        registered: "24 Jun 2024",
+        registered: "24 Jun 2026",
         instructors: "Cody Fisher",
         usersTitle: "Portrait Drawing Fundamentals",
         usersLesson: "16 Lessons",
@@ -42,7 +42,7 @@ const coursesContents: coursesTableContent[] = [
         price: "$61.00",
     },
     {
-        registered: "23 Jun 2024",
+        registered: "23 Jun 2026",
         instructors: "Floyd Miles",
         usersTitle: "Advanced App Development",
         usersLesson: "25 Lessons",
@@ -50,7 +50,7 @@ const coursesContents: coursesTableContent[] = [
         price: "$14.00",
     },
     {
-        registered: "31 Jun 2024",
+        registered: "31 Jun 2026",
         instructors: "Ralph Edwards",
         usersTitle: "HTML Fundamental Course",
         usersLesson: "17 Lessons ",

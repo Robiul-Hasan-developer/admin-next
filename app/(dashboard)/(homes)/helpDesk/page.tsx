@@ -14,9 +14,9 @@ import TicketsByTypeCard from "./components/tickets-by-type-card";
 import TicketsSolvedCreatedCard from "./components/tickets-solved-created-card";
 
 export const metadata: Metadata = {
-  title: "Help Desk Dashboard | WowDash Admin Panel",
+  title: "Help Desk Dashboard | Admina Admin Panel",
   description:
-    "Track tickets, SLA monitoring, agent performance, response times, and customer ratings with the Help Desk Dashboard in WowDash.",
+    "Track tickets, SLA monitoring, agent performance, response times, and customer ratings with the Help Desk Dashboard in Admina.",
 };
 
 const HelpDeskPage = () => {

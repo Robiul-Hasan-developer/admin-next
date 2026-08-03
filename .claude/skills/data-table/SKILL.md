@@ -1,6 +1,6 @@
 ---
 name: data-table
-description: Build a data table component in this WowDash/Admina project using the shadcn Table primitives, typed row data, next/image avatars, and lucide action icons. Use when adding any list/table view. Mirrors components/table/users-list-table.tsx.
+description: Build a data table component in this Admina project using the shadcn Table primitives, typed row data, next/image avatars, and lucide action icons. Use when adding any list/table view. Mirrors components/table/users-list-table.tsx.
 ---
 
 # Create a data table

@@ -7,9 +7,9 @@ import React, { useState } from "react";
 import toast from "react-hot-toast";
 
 const metadata: Metadata = {
-  title: "Colors & Theme Palette | WowDash Admin Dashboard",
+  title: "Colors & Theme Palette | Admina Admin Dashboard",
   description:
-    "Explore the color schemes, theme palettes, and customizable color utilities in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+    "Explore the color schemes, theme palettes, and customizable color utilities in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const ColorsPage = () => {

@@ -46,7 +46,7 @@ const WalletSidebar = () => {
       <CardContent className="p-0">
         <div className="px-6 py-5">
           {/* Header */}
-          <span className="mb-2 block">WowDash</span>
+          <span className="mb-2 block">Admina</span>
           <h5 className="text-2xl">$40,570.85</h5>
 
           {/* Actions */}

@@ -3,9 +3,9 @@ import DashboardBreadcrumb from '@/components/layout/dashboard-breadcrumb';
 import ClientFirebaseWrapper from './client-wrapper';
 
 export const metadata: Metadata = {
-    title: 'Notification Settings & Preferences | WowDash Admin Dashboard',
+    title: 'Notification Settings & Preferences | Admina Admin Dashboard',
     description:
-        'Configure and customize notification settings and preferences in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.',
+        'Configure and customize notification settings and preferences in the Admina Admin Dashboard built with Next.js and Tailwind CSS.',
 };
 
 export default function NotificationPage() {

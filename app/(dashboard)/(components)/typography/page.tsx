@@ -3,9 +3,9 @@ import { Card, CardContent } from "@/components/ui/card";
 import type { Metadata } from "next";
 
 const metadata: Metadata = {
-  title: "Typography & Text Styles | WowDash Admin Dashboard",
+  title: "Typography & Text Styles | Admina Admin Dashboard",
   description:
-    "Explore typography settings, font styles, and text utilities for consistent design in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+    "Explore typography settings, font styles, and text utilities for consistent design in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const TypographyPage = () => {
@@ -244,7 +244,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-cyan-600 dark:text-cyan-500 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
                 <div className="p-4 bg-green-50 dark:bg-green-600/20 rounded-lg border-l-[3px] border-green-600">
@@ -252,7 +252,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-green-600 dark:text-green-500 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
                 <div className="p-4 bg-cyan-50 dark:bg-cyan-600/20 rounded-lg border-l-[3px] border-cyan-600">
@@ -260,7 +260,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-cyan-600 dark:text-cyan-500 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
                 <div className="p-4 bg-red-50 dark:bg-red-600/20 rounded-lg border-l-[3px] border-red-600">
@@ -268,7 +268,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-red-600 dark:text-red-500 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
                 <div className="p-4 bg-yellow-50 dark:bg-yellow-600/20 rounded-lg border-l-[3px] border-yellow-600">
@@ -276,7 +276,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-yellow-600 dark:text-yellow-500 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
                 <div className="p-4 bg-neutral-50 dark:bg-neutral-600 rounded-lg border-l-[3px] border-neutral-600 dark:border-neutral-200">
@@ -284,7 +284,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-neutral-600 dark:text-neutral-200 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
               </div>
@@ -305,7 +305,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-cyan-600 dark:text-cyan-600 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
                 <div className="p-4 bg-transparent rounded-lg border border-start-width-3-px border-green-600">
@@ -313,7 +313,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-green-600 dark:text-green-600 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
                 <div className="p-4 bg-transparent rounded-lg border border-start-width-3-px border-cyan-600">
@@ -321,7 +321,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-cyan-600 dark:text-cyan-600 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
                 <div className="p-4 bg-transparent rounded-lg border border-start-width-3-px border-red-600">
@@ -329,7 +329,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-red-600 dark:text-red-600 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
                 <div className="p-4 bg-transparent rounded-lg border border-start-width-3-px border-yellow-600">
@@ -337,7 +337,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-yellow-600 dark:text-yellow-600 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
                 <div className="p-4 bg-transparent rounded-lg border border-start-width-3-px border-neutral-600">
@@ -345,7 +345,7 @@ const TypographyPage = () => {
                     Custom Blockquote Primary Example
                   </h6>
                   <span className="text-neutral-600 dark:text-neutral-200 mb-0">
-                    - WowDash
+                    - Admina
                   </span>
                 </div>
               </div>

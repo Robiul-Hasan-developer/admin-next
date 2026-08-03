@@ -11,9 +11,9 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 
 const metadata: Metadata = {
-    title: "Email Management & Communication | WowDash Admin Dashboard",
+    title: "Email Management & Communication | Admina Admin Dashboard",
     description:
-        "Access and manage email communications, inbox features, and message organization in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+        "Access and manage email communications, inbox features, and message organization in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const EmailPage = () => {

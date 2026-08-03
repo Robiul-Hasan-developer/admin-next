@@ -1,5 +1,5 @@
-import HeroImg from "@/public/assets/images/nft/nf-card-img.png";
-import HeroBg from "@/public/assets/images/nft/nft-gradient-bg.png";
+import HeroImg from "@/public/assets/images/homes/nft-card-img.png";
+import HeroBg from "@/public/assets/images/homes/nft-card-bg.png";
 import Image from "next/image";
 
 const NftHeroCard = () => {

@@ -9,8 +9,8 @@ interface User {
 const users: User[] = [
   {
     id: "1",
-    email: "wowdash@gmail.com",
-    name: "Wowdash",
+    email: "admina@gmail.com",
+    name: "Admina",
     password: "Pa$$w0rd!"
   }
 ]

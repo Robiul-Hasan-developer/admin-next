@@ -20,7 +20,7 @@ const latestAppointmentContents: AppointmentTableContent[] = [
     {
         name: "General Checkup",
         id: "#63254",
-        date: "27 Mar 2024",
+        date: "27 Mar 2026",
         status: {
             label: "Completed",
             type: "success"
@@ -74,7 +74,7 @@ const latestAppointmentContents: AppointmentTableContent[] = [
     {
         name: "General Checkup",
         id: "#63254",
-        date: "27 Mar 2024",
+        date: "27 Mar 2026",
         status: {
             label: "Completed",
             type: "success"

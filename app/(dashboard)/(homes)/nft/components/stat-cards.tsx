@@ -76,8 +76,8 @@ const StatCards = () => {
               <span className="text-neutral-500 dark:text-neutral-400 text-sm font-medium block mb-1">{s.label}</span>
               <div className="flex items-end justify-between gap-2">
                 <h2 className="font-bold mb-0 text-2xl text-neutral-900 dark:text-white">{s.value}</h2>
-                <div className="w-[90px] h-12 shrink-0">
-                  <AnalyticsStatSparkline data={s.data} color={s.sparkColor} />
+                <div className="w-[90px] h-12 shrink-0 overflow-hidden flex items-center justify-end">
+                  <AnalyticsStatSparkline data={s.data} color={s.sparkColor} width={90} height={48} />
                 </div>
               </div>
             </div>

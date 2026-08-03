@@ -23,15 +23,15 @@ import Link from 'next/link';
 const SearchBox = () => {
     return (
         <Dialog>
-            <DialogTrigger>
-                <div className="relative sm:max-w-[388px] w-full cursor-pointer">
-                    <Input 
-                        className={cn("bg-gray-100 hover:bg-gray-200 dark:bg-slate-700 shadow-none focus-visible:ring-0 focus-visible:border-primary border border-slate-300 h-10 pe-6 ps-11 w-full cursor-pointer disabled:opacity-[1] dark:border-slate-600 sm:block hidden")} 
-                        placeholder="Search..." 
+            <DialogTrigger asChild>
+                <div className="relative sm:w-[300px] w-full cursor-pointer">
+                    <Input
+                        className={cn("bg-white dark:bg-slate-700 rounded-full shadow-none focus-visible:ring-0 focus-visible:border-primary border border-gray-200 h-11 ps-5 pe-14 w-full cursor-pointer disabled:opacity-[1] dark:border-slate-600 text-sm placeholder:text-neutral-400 sm:block hidden")}
+                        placeholder="Search"
                         disabled
                     />
-                    <span className="sm:absolute sm:top-[50%] sm:start-0 sm:ms-4 sm:-translate-y-[50%]">
-                        <Search className='text-neutral-500 dark:text-white' width={18} height={18} />
+                    <span className="hidden sm:flex absolute top-1/2 end-1.5 -translate-y-1/2 w-8 h-8 rounded-full bg-primary hover:bg-primary/90 text-white items-center justify-center transition-colors">
+                        <Search width={16} height={16} />
                     </span>
                 </div>
             </DialogTrigger>

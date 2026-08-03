@@ -10,17 +10,20 @@ interface Props {
   data: number[];
   /** Fixed line color; when omitted the reactive primary color is used. */
   color?: string;
+  /** Chart size — defaults to 120×60. Pass smaller values to fit a tighter card slot. */
+  width?: number;
+  height?: number;
 }
 
-const AnalyticsStatSparkline = ({ data, color }: Props) => {
+const AnalyticsStatSparkline = ({ data, color, width = 120, height = 60 }: Props) => {
   const { primary } = usePrimaryColor();
   const lineColor = color ?? primary;
 
   const options: ApexOptions = {
     chart: {
       type: "line",
-      height: 60,
-      width: 120,
+      height,
+      width,
       sparkline: { enabled: true },
       toolbar: { show: false },
       zoom: { enabled: false },
@@ -34,7 +37,7 @@ const AnalyticsStatSparkline = ({ data, color }: Props) => {
     grid: { show: false },
   };
 
-  return <Chart options={options} series={[{ data }]} type="line" height={60} width={120} />;
+  return <Chart options={options} series={[{ data }]} type="line" height={height} width={width} />;
 };
 
 export default AnalyticsStatSparkline;

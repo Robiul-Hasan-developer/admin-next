@@ -7,9 +7,9 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 
 const metadata: Metadata = {
-    title: "Form Validation & Input Handling | WowDash Admin Dashboard",
+    title: "Form Validation & Input Handling | Admina Admin Dashboard",
     description:
-        "Implement robust form validation and input handling techniques in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+        "Implement robust form validation and input handling techniques in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const FormValidation = () => {

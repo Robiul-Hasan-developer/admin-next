@@ -6,9 +6,9 @@ import WalletCard from "./components/WalletCard";
 import WalletSidebar from "./components/WalletSidebar";
 
 const metadata: Metadata = {
-  title: "Wallet Dashboard | WowDash Finance & Transactions",
+  title: "Wallet Dashboard | Admina Finance & Transactions",
   description:
-    "Manage your wallet, track transactions, and monitor balances with the WowDash Wallet Dashboard. Built with Next.js and Tailwind CSS for a fast and responsive admin experience.",
+    "Manage your wallet, track transactions, and monitor balances with the Admina Wallet Dashboard. Built with Next.js and Tailwind CSS for a fast and responsive admin experience.",
 };
 
 const WalletPage = () => {

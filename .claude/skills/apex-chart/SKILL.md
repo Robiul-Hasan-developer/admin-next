@@ -1,6 +1,6 @@
 ---
 name: apex-chart
-description: Create an ApexCharts chart component in this WowDash/Admina project the way the codebase does it — client component, dynamic import with ssr:false, typed ApexOptions, theme-color prop. Use when adding any chart/graph/sparkline. Mirrors components/charts/card-small-chart.tsx.
+description: Create an ApexCharts chart component in this Admina project the way the codebase does it — client component, dynamic import with ssr:false, typed ApexOptions, theme-color prop. Use when adding any chart/graph/sparkline. Mirrors components/charts/card-small-chart.tsx.
 ---
 
 # Create an ApexCharts chart

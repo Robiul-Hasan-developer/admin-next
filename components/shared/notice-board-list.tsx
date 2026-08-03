@@ -1,10 +1,9 @@
 "use client";
 
-import React from "react";
-import Image, { StaticImageData } from "next/image";
 import BoardImage1 from "@/public/assets/images/notice/board-img1.png";
 import BoardImage2 from "@/public/assets/images/notice/board-img2.png";
 import BoardImage3 from "@/public/assets/images/notice/board-img3.png";
+import Image, { StaticImageData } from "next/image";
 
 interface NoticeItem {
   id: number;
@@ -20,7 +19,7 @@ const noticeData: NoticeItem[] = [
     name: "Admin",
     message:
       "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy.",
-    date: "25 Jan 2024",
+    date: "25 Jan 2026",
     image: BoardImage1,
   },
   {
@@ -28,7 +27,7 @@ const noticeData: NoticeItem[] = [
     name: "Kathryn Murphy",
     message:
       "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    date: "25 Jan 2024",
+    date: "25 Jan 2026",
     image: BoardImage2,
   },
   {
@@ -36,7 +35,7 @@ const noticeData: NoticeItem[] = [
     name: "Cameron Williamson",
     message:
       "Lorem Ipsum is simply dummy text of the printing Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-    date: "25 Jan 2024",
+    date: "25 Jan 2026",
     image: BoardImage3,
   },
 ];

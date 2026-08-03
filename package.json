@@ -1,10 +1,11 @@
 {
-  "name": "wowdash-next-typescript-shadcn",
+  "name": "admina-next-typescript-shadcn",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "predev": "powershell -NoProfile -Command \"Get-NetTCPConnection -LocalPort 3000 -State Listen -ErrorAction SilentlyContinue | Select-Object -ExpandProperty OwningProcess -Unique | ForEach-Object { Stop-Process -Id $_ -Force -ErrorAction SilentlyContinue }; exit 0\"",
-    "dev": "next dev",
+    "dev": "next dev --webpack",
+    "dev:turbo": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint ."

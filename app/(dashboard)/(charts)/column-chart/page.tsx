@@ -9,9 +9,9 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 
 const metadata: Metadata = {
-    title: "Column Charts & Data Visualization | WowDash Admin Dashboard",
+    title: "Column Charts & Data Visualization | Admina Admin Dashboard",
     description:
-        "Explore various interactive chart components for analytics and data visualization in the WowDash Admin Dashboard template built with Next.js and Tailwind CSS.",
+        "Explore various interactive chart components for analytics and data visualization in the Admina Admin Dashboard template built with Next.js and Tailwind CSS.",
 };
 
 const ColumnChartPage = () => {

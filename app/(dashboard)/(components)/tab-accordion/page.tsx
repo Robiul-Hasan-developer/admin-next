@@ -9,9 +9,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 const metadata: Metadata = {
-  title: "Tabs & Accordion Components | WowDash Admin Dashboard",
+  title: "Tabs & Accordion Components | Admina Admin Dashboard",
   description:
-    "Explore interactive tabs and accordion components for organized content display in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+    "Explore interactive tabs and accordion components for organized content display in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const TypographyPage = () => {

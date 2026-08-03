@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: Project-aware front-end code review for this WowDash/Admina Next.js + TypeScript + Tailwind v4 + shadcn project. Use when the user asks to review changes, a component, or a PR for convention, accessibility, performance, and correctness issues specific to this codebase.
+description: Project-aware front-end code review for this Admina Next.js + TypeScript + Tailwind v4 + shadcn project. Use when the user asks to review changes, a component, or a PR for convention, accessibility, performance, and correctness issues specific to this codebase.
 ---
 
 # Project-aware code review

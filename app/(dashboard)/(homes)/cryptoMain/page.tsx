@@ -17,9 +17,9 @@ import TopRevenueChannelsCard from "./components/top-revenue-channels-card";
 import TransactionsCard from "./components/transactions-card";
 
 export const metadata: Metadata = {
-  title: "Crypto Dashboard | WowDash Admin Panel",
+  title: "Crypto Dashboard | Admina Admin Panel",
   description:
-    "Track crypto coins, statistics, allocation, market cap, daily averages, transactions, and market overview with the Crypto Dashboard in WowDash.",
+    "Track crypto coins, statistics, allocation, market cap, daily averages, transactions, and market overview with the Crypto Dashboard in Admina.",
 };
 
 const CryptoMainPage = () => {

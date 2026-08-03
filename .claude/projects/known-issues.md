@@ -39,7 +39,7 @@
 - `utils/db.ts` is an **in-memory array** with a single user and **plaintext password comparison**.
   There is no real database and no password hashing. Safe for a template/demo only. If asked to make
   auth real: add a datasource + hashing (bcrypt/argon2) and stop comparing plaintext.
-- `components/auth/login-form.tsx` ships **prefilled demo credentials** (`wowdash@gmail.com` /
+- `components/auth/login-form.tsx` ships **prefilled demo credentials** (`admina@gmail.com` /
   `Pa$$w0rd!`) as `defaultValues`. Fine for a demo; remove for any real deployment.
 
 ## Naming inconsistencies

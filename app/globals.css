@@ -122,6 +122,14 @@
     @apply bg-background text-foreground;
   }
 
+  /* All buttons and links show a pointer cursor (disabled buttons keep the default). */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  a,
+  label[for] {
+    @apply cursor-pointer;
+  }
+
   /* Thin scrollbar css start */
   .scrollbar-thin::-webkit-scrollbar {
     @apply w-1.5;

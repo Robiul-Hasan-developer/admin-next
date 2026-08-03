@@ -20,9 +20,9 @@ import TopCustomersCard from "./components/top-customers-card";
 import TopSellersCard from "./components/top-sellers-card";
 
 export const metadata: Metadata = {
-  title: "eCommerce Dashboard | WowDash Admin Panel",
+  title: "eCommerce Dashboard | Admina Admin Panel",
   description:
-    "Track revenue, orders, conversion, top customers, delivery status, and store activity with the eCommerce Dashboard in WowDash.",
+    "Track revenue, orders, conversion, top customers, delivery status, and store activity with the eCommerce Dashboard in Admina.",
 };
 
 const EcommercePage = () => {

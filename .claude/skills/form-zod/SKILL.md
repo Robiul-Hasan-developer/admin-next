@@ -1,6 +1,6 @@
 ---
 name: form-zod
-description: Build an accessible form in this WowDash/Admina project using react-hook-form + zod + shadcn Form primitives, with schemas centralized in lib/zod.ts. Use when adding or editing any form (login, settings, create/edit). Mirrors components/auth/login-form.tsx.
+description: Build an accessible form in this Admina project using react-hook-form + zod + shadcn Form primitives, with schemas centralized in lib/zod.ts. Use when adding or editing any form (login, settings, create/edit). Mirrors components/auth/login-form.tsx.
 ---
 
 # Create a form (react-hook-form + zod + shadcn)

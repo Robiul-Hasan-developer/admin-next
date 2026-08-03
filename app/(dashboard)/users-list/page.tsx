@@ -10,9 +10,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const metadata: Metadata = {
-    title: "Users List & Management | WowDash Admin Dashboard",
+    title: "Users List & Management | Admina Admin Dashboard",
     description:
-        "View, manage, and organize users with the users list feature in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+        "View, manage, and organize users with the users list feature in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const UsersList = () => {

@@ -12,9 +12,9 @@ import TopArtworksCard from "./components/top-artworks-card";
 import TrendingBidsCard from "./components/trending-bids-card";
 
 export const metadata: Metadata = {
-  title: "NFT Dashboard | WowDash Admin Panel",
+  title: "NFT Dashboard | Admina Admin Panel",
   description:
-    "Discover, collect and sell NFTs — track marketplace volume, trending bids, top artworks, live auctions and exclusive collections with the NFT Dashboard in WowDash.",
+    "Discover, collect and sell NFTs — track marketplace volume, trending bids, top artworks, live auctions and exclusive collections with the NFT Dashboard in Admina.",
 };
 
 const NftPage = () => {

@@ -15,9 +15,9 @@ import { Lock, Mail, PhoneCall, UserRound } from "lucide-react";
 import type { Metadata } from "next";
 
 const metadata: Metadata = {
-    title: "Input Layouts & Form Structure | WowDash Admin Dashboard",
+    title: "Input Layouts & Form Structure | Admina Admin Dashboard",
     description:
-        "Organize and customize input layouts and form structures for optimal user experience in the WowDash Admin Dashboard built with Next.js and Tailwind CSS.",
+        "Organize and customize input layouts and form structures for optimal user experience in the Admina Admin Dashboard built with Next.js and Tailwind CSS.",
 };
 
 const InputLayout = () => {

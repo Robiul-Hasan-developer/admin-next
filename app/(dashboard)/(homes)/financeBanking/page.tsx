@@ -15,9 +15,9 @@ import RevenueMarginCard from "./components/revenue-margin-card";
 import TotalBalanceCard from "./components/total-balance-card";
 
 export const metadata: Metadata = {
-  title: "Finance & Banking Dashboard | WowDash Admin Panel",
+  title: "Finance & Banking Dashboard | Admina Admin Panel",
   description:
-    "Monitor balance, income, expenses, revenue margins, marketing spend, receivables, investments, transactions, and audits with the Finance & Banking Dashboard in WowDash.",
+    "Monitor balance, income, expenses, revenue margins, marketing spend, receivables, investments, transactions, and audits with the Finance & Banking Dashboard in Admina.",
 };
 
 const FinanceBankingPage = () => {

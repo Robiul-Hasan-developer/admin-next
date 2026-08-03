@@ -12,9 +12,9 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 
 const metadata: Metadata = {
-  title: "AI Dashboard | WowDash Admin Panel",
+  title: "AI Dashboard | Admina Admin Panel",
   description:
-    "Explore AI analytics, monitor model performance, and track intelligent automation workflows in the AI Dashboard of WowDash Admin Template.",
+    "Explore AI analytics, monitor model performance, and track intelligent automation workflows in the AI Dashboard of Admina Admin Template.",
 };
 
 

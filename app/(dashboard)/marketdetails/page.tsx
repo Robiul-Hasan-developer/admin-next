@@ -6,9 +6,9 @@ import MarketplaceDetailsCard from "./components/MarketplaceDetailsCard";
 import MarketplaceDetailsSidebar from "./components/MarketplaceDetailsSidebar";
 
 const metadata: Metadata = {
-    title: "Marketplace Details | WowDash Admin Dashboard",
+    title: "Marketplace Details | Admina Admin Dashboard",
     description:
-        "View detailed marketplace insights including product information, analytics, and seller data in WowDash Admin Dashboard. Designed with Next.js, TypeScript, and Tailwind CSS for modern web apps.",
+        "View detailed marketplace insights including product information, analytics, and seller data in Admina Admin Dashboard. Designed with Next.js, TypeScript, and Tailwind CSS for modern web apps.",
 };
 
 const MarketplaceDetailsPage = () => {

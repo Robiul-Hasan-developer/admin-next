@@ -11,7 +11,7 @@ import NotificationImg2 from '@/public/assets/images/notification/profile-4.png'
 import NotificationImg3 from '@/public/assets/images/notification/profile-5.png';
 import NotificationImg4 from '@/public/assets/images/notification/profile-6.png';
 import NotificationImg5 from '@/public/assets/images/notification/profile-7.png';
-import { Mail } from 'lucide-react';
+import { MessageCircleMore } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -21,11 +21,12 @@ const MessageDropdown = () => {
       <DropdownMenuTrigger asChild>
         <Button
           size="icon"
+          variant="outline"
           className={cn(
-            'rounded-[50%] text-neutral-900 sm:w-10 sm:h-10 w-8 h-8 bg-gray-200/75 hover:bg-slate-200 focus-visible:ring-0 dark:bg-slate-700 dark:hover:bg-slate-600 border-0 cursor-pointer data-[state=open]:bg-gray-300 dark:data-[state=open]:bg-slate-600'
+            'rounded-full sm:w-10 sm:h-10 w-9 h-9 border border-gray-200 dark:border-slate-600 bg-white dark:bg-[#273142] text-neutral-600 dark:text-neutral-300 hover:bg-gray-50 dark:hover:bg-slate-700 hover:text-primary dark:hover:text-primary shadow-none focus-visible:ring-0 cursor-pointer data-[state=open]:bg-gray-100 dark:data-[state=open]:bg-slate-600 data-[state=open]:text-primary'
           )}
         >
-          <Mail />
+          <MessageCircleMore className="h-[1.15rem] w-[1.15rem]" />
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent className="sm:w-[400px] max-h-[unset] me-6 p-0 rounded-2xl overflow-hidden shadow-lg block">

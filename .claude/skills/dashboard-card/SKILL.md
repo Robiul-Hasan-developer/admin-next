@@ -1,6 +1,6 @@
 ---
 name: dashboard-card
-description: Build a dashboard card/widget component for this WowDash/Admina project following the shadcn Card + typed-mock-data + lucide-icon pattern. Use when adding stat cards, list cards, or any dashboard widget. Mirrors app/(dashboard)/(homes)/crm/components/stats-card.tsx.
+description: Build a dashboard card/widget component for this Admina project following the shadcn Card + typed-mock-data + lucide-icon pattern. Use when adding stat cards, list cards, or any dashboard widget. Mirrors app/(dashboard)/(homes)/crm/components/stats-card.tsx.
 ---
 
 # Create a dashboard card / widget

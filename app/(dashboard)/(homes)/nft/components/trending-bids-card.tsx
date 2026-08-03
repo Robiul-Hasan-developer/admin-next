@@ -1,15 +1,12 @@
 "use client";
 
+import { default as Item1, default as Item4 } from "@/public/assets/images/homes/nft-img1.png";
+import { default as Item2, default as Item5 } from "@/public/assets/images/homes/nft-img2.png";
+import { default as Item3, default as Item6 } from "@/public/assets/images/homes/nft-img3.png";
 import Creator1 from "@/public/assets/images/nft/creator-img1.png";
 import Creator2 from "@/public/assets/images/nft/creator-img2.png";
 import Creator3 from "@/public/assets/images/nft/creator-img3.png";
 import Creator4 from "@/public/assets/images/nft/creator-img4.png";
-import Item1 from "@/public/assets/images/nft/nft-items-img1.png";
-import Item2 from "@/public/assets/images/nft/nft-items-img2.png";
-import Item3 from "@/public/assets/images/nft/nft-items-img3.png";
-import Item4 from "@/public/assets/images/nft/nft-items-img4.png";
-import Item5 from "@/public/assets/images/nft/nft-items-img5.png";
-import Item6 from "@/public/assets/images/nft/nft-items-img6.png";
 import { LineChart, Timer, TrendingUp } from "lucide-react";
 import Image, { type StaticImageData } from "next/image";
 import { useEffect, useState } from "react";

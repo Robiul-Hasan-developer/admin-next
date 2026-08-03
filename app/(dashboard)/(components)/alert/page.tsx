@@ -4,9 +4,9 @@ import { AlertCircle, BadgeCheck, CheckCheck, Clock, Link, ShieldCheck, Smile, T
 import type { Metadata } from "next";
 
 const metadata: Metadata = {
-  title: "Alert Notifications & Messages | WowDash Admin Dashboard",
+  title: "Alert Notifications & Messages | Admina Admin Dashboard",
   description:
-    "Manage and customize alert notifications, messages, and user prompts with the WowDash Admin Dashboard template built using Next.js and Tailwind CSS.",
+    "Manage and customize alert notifications, messages, and user prompts with the Admina Admin Dashboard template built using Next.js and Tailwind CSS.",
 };
 
 const TypographyPage = () => {
