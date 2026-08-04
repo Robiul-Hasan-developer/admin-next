@@ -1,77 +1,131 @@
-import GenerateContentCard from "@/app/(dashboard)/(homes)/dashboard/components/generate-content-card";
-import SalesStaticCard from "@/app/(dashboard)/(homes)/dashboard/components/sales-static-card";
-import StatCard from "@/app/(dashboard)/(homes)/dashboard/components/stat-card";
-import TabsWithTableCard from "@/app/(dashboard)/(homes)/dashboard/components/tabs-with-table-card";
-import TopCountriesCard from "@/app/(dashboard)/(homes)/dashboard/components/top-countries-card";
-import TopPerformerCard from "@/app/(dashboard)/(homes)/dashboard/components/top-performer-card";
-import TotalSubscriberCard from "@/app/(dashboard)/(homes)/dashboard/components/total-subscriber-card";
-import UserOverviewCard from "@/app/(dashboard)/(homes)/dashboard/components/user-overview-card";
 import DashboardBreadcrumb from "@/components/layout/dashboard-breadcrumb";
 import LoadingSkeleton from "@/components/loading-skeleton";
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import CustomerGrowthCard from "./components/customer-growth-card";
+import CustomerSatisfactionCard from "./components/customer-satisfaction-card";
+import DeliveryStatusCard from "./components/delivery-status-card";
+import OrderSummaryCard from "./components/order-summary-card";
+import PaymentMethodsCard from "./components/payment-methods-card";
+import QuickActionsCard from "./components/quick-actions-card";
+import RecentOrdersCard from "./components/recent-orders-card";
+import ReturningClientsCard from "./components/returning-clients-card";
+import RevenueByCategoryCard from "./components/revenue-by-category-card";
+import RevenueByLocationsCard from "./components/revenue-by-locations-card";
+import SalesOverviewCard from "./components/sales-overview-card";
+import StatCards from "./components/stat-cards";
+import StockAlertsCard from "./components/stock-alerts-card";
+import StoreActivityTimelineCard from "./components/store-activity-timeline-card";
+import TopCustomersCard from "./components/top-customers-card";
+import TopSellersCard from "./components/top-sellers-card";
 
-const metadata: Metadata = {
-  title: "AI Dashboard | Admina Admin Panel",
+export const metadata: Metadata = {
+  title: "eCommerce Dashboard | Admina Admin Panel",
   description:
-    "Explore AI analytics, monitor model performance, and track intelligent automation workflows in the AI Dashboard of Admina Admin Template.",
+    "Track revenue, orders, conversion, top customers, delivery status, and store activity with the eCommerce Dashboard in Admina.",
 };
 
-
-export default async function DashboardPage() {
+const EcommercePage = () => {
   return (
     <>
-      <DashboardBreadcrumb title="AI" text="AI" />
+      <DashboardBreadcrumb title="eCommerce" text="eCommerce" />
 
-      <Suspense fallback={<LoadingSkeleton />}>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-5 gap-6">
-          <StatCard />
-        </div>
-      </Suspense>
-
-      <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 mt-6">
-        <div className="xl:col-span-12 2xl:col-span-6">
+      <div className="grid grid-cols-12 gap-6 mt-6">
+        <div className="col-span-12 2xl:col-span-6">
           <Suspense fallback={<LoadingSkeleton />}>
-            <SalesStaticCard />
+            <StatCards />
           </Suspense>
         </div>
 
-        <div className="xl:col-span-6 2xl:col-span-3">
+        <div className="col-span-12 md:col-span-6 2xl:col-span-3">
           <Suspense fallback={<LoadingSkeleton />}>
-            <TotalSubscriberCard />
+            <DeliveryStatusCard />
           </Suspense>
         </div>
 
-        <div className="xl:col-span-6 2xl:col-span-3">
+        <div className="col-span-12 md:col-span-6 2xl:col-span-3">
           <Suspense fallback={<LoadingSkeleton />}>
-            <UserOverviewCard />
+            <ReturningClientsCard />
           </Suspense>
         </div>
 
-        <div className="xl:col-span-12 2xl:col-span-9">
+        <div className="col-span-12 2xl:col-span-6">
           <Suspense fallback={<LoadingSkeleton />}>
-            <TabsWithTableCard />
+            <SalesOverviewCard />
           </Suspense>
         </div>
 
-        <div className="xl:col-span-12 2xl:col-span-3">
+        <div className="col-span-12 md:col-span-6 2xl:col-span-3">
           <Suspense fallback={<LoadingSkeleton />}>
-            <TopPerformerCard />
+            <OrderSummaryCard />
           </Suspense>
         </div>
 
-        <div className="xl:col-span-12 2xl:col-span-6">
+        <div className="col-span-12 md:col-span-6 2xl:col-span-3">
           <Suspense fallback={<LoadingSkeleton />}>
-            <TopCountriesCard />
+            <RevenueByCategoryCard />
           </Suspense>
         </div>
 
-        <div className="xl:col-span-12 2xl:col-span-6">
+        <div className="col-span-12 md:col-span-6 2xl:col-span-3">
           <Suspense fallback={<LoadingSkeleton />}>
-            <GenerateContentCard />
+            <TopCustomersCard />
+          </Suspense>
+        </div>
+
+        <div className="col-span-12 md:col-span-6 2xl:col-span-3">
+          <Suspense fallback={<LoadingSkeleton />}>
+            <TopSellersCard />
+          </Suspense>
+        </div>
+
+        <div className="col-span-12 2xl:col-span-6">
+          <Suspense fallback={<LoadingSkeleton />}>
+            <RevenueByLocationsCard />
+          </Suspense>
+        </div>
+
+        <div className="col-span-12 2xl:col-span-8">
+          <Suspense fallback={<LoadingSkeleton />}>
+            <RecentOrdersCard />
+          </Suspense>
+        </div>
+
+        <div className="col-span-12 2xl:col-span-4">
+          <Suspense fallback={<LoadingSkeleton />}>
+            <PaymentMethodsCard />
+            <div className="mt-6">
+              <CustomerSatisfactionCard />
+            </div>
+          </Suspense>
+        </div>
+
+        <div className="col-span-12 2xl:col-span-6">
+          <Suspense fallback={<LoadingSkeleton />}>
+            <StockAlertsCard />
+          </Suspense>
+        </div>
+
+        <div className="col-span-12 2xl:col-span-6">
+          <Suspense fallback={<LoadingSkeleton />}>
+            <StoreActivityTimelineCard />
+          </Suspense>
+        </div>
+
+        <div className="col-span-12 2xl:col-span-8">
+          <Suspense fallback={<LoadingSkeleton />}>
+            <CustomerGrowthCard />
+          </Suspense>
+        </div>
+
+        <div className="col-span-12 2xl:col-span-4">
+          <Suspense fallback={<LoadingSkeleton />}>
+            <QuickActionsCard />
           </Suspense>
         </div>
       </div>
     </>
   );
-}
+};
+
+export default EcommercePage;

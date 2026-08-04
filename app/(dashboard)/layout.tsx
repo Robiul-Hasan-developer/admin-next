@@ -19,7 +19,7 @@ export default async function DashboardLayout({
     return (
       <div className="p-8 text-center">
         <h2 className="text-xl font-semibold mb-2">Something went wrong!</h2>
-        <p className="text-muted-foreground">We couldn't load the layout. Please try again later.</p>
+        <p className="text-muted-foreground">We could not load the layout. Please try again later.</p>
       </div>
     );
   }

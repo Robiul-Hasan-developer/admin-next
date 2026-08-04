@@ -1,8 +1,14 @@
-import { Rocket } from "lucide-react";
+import HeroBg from "@/public/assets/images/homes/dashboard-two-bg-img.png";
+import HeroImg from "@/public/assets/images/homes/dashboard-two-img1.png";
+import Image from "next/image";
+
 
 const UpgradeBanner = () => {
   return (
-    <div className="bg-gradient-to-r from-primary to-primary/80 py-10 rounded-lg ps-[60px] pe-6 flex items-center h-full overflow-hidden">
+ <div
+      className="bg-cover bg-center bg-no-repeat py-10 rounded-2xl ps-6 lg:ps-[60px] pe-6 flex items-center h-full"
+      style={{ backgroundImage: `url(${HeroBg.src})` }}
+    >
       <div className="flex items-center justify-between gap-4 md:flex-nowrap flex-wrap w-full">
         <div className="max-w-[440px] w-full">
           <span className="inline-block py-1 px-3 bg-white/15 text-white font-semibold text-lg mb-2 rounded">
@@ -21,8 +27,8 @@ const UpgradeBanner = () => {
             Upgrade Now
           </button>
         </div>
-        <div className="text-center hidden lg:block shrink-0">
-          <Rocket className="w-28 h-28 text-white/90" />
+          <div className="text-center hidden lg:block shrink-0">
+          <Image src={HeroImg} alt="NFT showcase" className="h-auto w-auto" />
         </div>
       </div>
     </div>

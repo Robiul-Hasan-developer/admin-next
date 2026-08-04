@@ -35,7 +35,6 @@ import {
   Headset,
   House,
   KeyRound,
-  LayoutDashboard,
   LayoutGrid,
   LineChart,
   ListChecks,
@@ -70,7 +69,7 @@ import {
   UserPlus,
   UsersRound,
   Wallet,
-  X,
+  X
 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -106,8 +105,7 @@ const MENU: MenuGroup[] = [
     label: "Dashboards",
     icon: House,
     items: [
-      { label: "AI", href: "/dashboard", icon: LayoutDashboard },
-      { label: "E-commerce", href: "/ecommerce", icon: ShoppingCart },
+      { label: "E-commerce", href: "/dashboard", icon: ShoppingCart },
       { label: "Analytics", href: "/analytics", icon: BarChart3 },
       { label: "AI Crypto Trading", href: "/cryptoMain", icon: Bitcoin },
       { label: "CRM", href: "/crm", icon: PieChart },
