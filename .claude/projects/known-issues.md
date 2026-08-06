@@ -47,7 +47,7 @@
 - Filename casing is mixed: mostly **kebab-case**, some newer files **PascalCase**
   (`MarketplaceCard.tsx`, `WalletSidebar.tsx`, `TimeSeriesChart.tsx`, `LastStatisticsHourChart.tsx`,
   `MarketplaceDetailsCard.tsx`). Prefer kebab-case for new files (see conventions.md).
-- `app/(dashboard)/(homes)/ecommerce/component/` uses the **singular** folder name; every other
+- `app/(dashboard)/(homes)/dashboard/component/` uses the **singular** folder name; every other
   home uses plural `components/`.
 
 ## Metadata

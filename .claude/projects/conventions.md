@@ -13,7 +13,7 @@
   (`MarketplaceCard.tsx`, `WalletSidebar.tsx`, `TimeSeriesChart.tsx`). This is an inconsistency —
   **prefer kebab-case for new files** to match the majority, unless you are extending a
   PascalCase feature folder (e.g. `wallet/`, `marketplace/`), in which case match its neighbours.
-- ⚠️ `app/(dashboard)/(homes)/ecommerce/component/` is **singular** (`component`) — every other
+- ⚠️ `app/(dashboard)/(homes)/dashboard/component/` is **singular** (`component`) — every other
   home uses plural `components/`. Don't copy the singular; use `components/` for new folders.
 
 ## Components

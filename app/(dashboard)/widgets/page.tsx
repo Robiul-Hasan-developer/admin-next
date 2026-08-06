@@ -1,18 +1,17 @@
-import type { Metadata } from "next";
-import React from "react";
-import DashboardBreadcrumb from "@/components/layout/dashboard-breadcrumb";
-import DefaultCardComponent from "@/app/(dashboard)/components/default-card-component";
-import StatCard from "@/app/(dashboard)/(homes)/dashboard/components/stat-card";
-import StatsCard from "@/app/(dashboard)/(homes)/crm/components/stats-card";
-import StatsCardTwo from '@/app/(dashboard)/(homes)/ecommerce/component/stats-card';
-import StatsCardThree from '@/app/(dashboard)/(homes)/cryptocurrency/components/stats-card';
-import SalesStaticCard from "@/app/(dashboard)/(homes)/dashboard/components/sales-static-card";
-import TopCountriesCard from "@/app/(dashboard)/(homes)/dashboard/components/top-countries-card";
 import ClientPaymentStatusCard from "@/app/(dashboard)/(homes)/crm/components/client-payment-status-card";
 import EarningStatisticsCard from "@/app/(dashboard)/(homes)/crm/components/earning-statistics-card";
-import UserOverviewCard from "@/app/(dashboard)/(homes)/dashboard/components/user-overview-card";
+import StatsCard from "@/app/(dashboard)/(homes)/crm/components/stats-card";
+import StatsCardThree from '@/app/(dashboard)/(homes)/cryptocurrency/components/stats-card';
+import SalesStaticCard from "@/app/(dashboard)/(homes)/dashboard-prev-com/components/sales-static-card";
+import StatCard from "@/app/(dashboard)/(homes)/dashboard-prev-com/components/stat-card";
+import TopCountriesCard from "@/app/(dashboard)/(homes)/dashboard-prev-com/components/top-countries-card";
+import UserOverviewCard from "@/app/(dashboard)/(homes)/dashboard-prev-com/components/user-overview-card";
+import DailySalesCard from "@/app/(dashboard)/(homes)/dashboard/component/daily-sales-card";
+import StatsCardTwo from '@/app/(dashboard)/(homes)/dashboard/component/stats-card';
 import StaticCard from "@/app/(dashboard)/(homes)/investment/components/static-card";
-import DailySalesCard from "@/app/(dashboard)/(homes)/ecommerce/component/daily-sales-card";
+import DefaultCardComponent from "@/app/(dashboard)/components/default-card-component";
+import DashboardBreadcrumb from "@/components/layout/dashboard-breadcrumb";
+import type { Metadata } from "next";
 
 const metadata: Metadata = {
     title: "Widgets & Dashboard Components | Admina Admin Dashboard",

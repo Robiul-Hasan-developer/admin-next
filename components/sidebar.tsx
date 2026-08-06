@@ -363,9 +363,9 @@ export function TwinSidebar() {
         type="button"
         aria-label="Open menu"
         onClick={openMobile}
-        className="xl:hidden fixed top-4 start-4 z-[1050] w-11 h-11 inline-flex items-center justify-center rounded-xl bg-white dark:bg-[#273142] text-[#1f2937] dark:text-white shadow-[0_4px_16px_rgba(24,27,44,0.14)] dark:shadow-[0_4px_16px_rgba(0,0,0,0.45)]"
+        className="xl:hidden fixed top-[10px] start-4 z-[1050] w-9 h-9 inline-flex items-center justify-center rounded-md bg-white dark:bg-[#273142] text-[#1f2937] dark:text-white shadow-[0_4px_16px_rgba(24,27,44,0.14)] dark:shadow-[0_4px_16px_rgba(0,0,0,0.45)]"
       >
-        <Menu className="w-6 h-6" />
+        <Menu className="w-5 h-5" />
       </button>
 
       {/* Backdrop (mobile) */}
@@ -378,7 +378,7 @@ export function TwinSidebar() {
 
       <aside
         aria-label="Primary navigation"
-        className={`fixed top-0 start-0 h-screen z-[9] flex bg-white dark:bg-[#273142] dark:shadow-[0_0_24px_rgba(0,0,0,0.35)] transition-transform duration-300 xl:translate-x-0 rtl:xl:translate-x-0 ${
+        className={`fixed top-0 start-0 h-screen xl:z-[9] z-[9999] flex bg-white dark:bg-[#273142] dark:shadow-[0_0_24px_rgba(0,0,0,0.35)] transition-transform duration-300 xl:translate-x-0 rtl:xl:translate-x-0 ${
           mobileOpen ? "translate-x-0" : "-translate-x-full rtl:translate-x-full"
         }`}
       >
