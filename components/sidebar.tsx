@@ -11,8 +11,6 @@
  */
 
 import LogoIcon from "@/public/assets/images/logo-icon.png";
-import LogoLight from "@/public/assets/images/logo-light.png";
-import LogoDark from "@/public/assets/images/logo.png";
 import type { LucideIcon } from "lucide-react";
 import {
   AlertCircle,
@@ -420,10 +418,13 @@ export function TwinSidebar() {
           }`}
         >
           <div className="flex items-center justify-between gap-2 h-[78px] px-5 shrink-0">
-            <Link href="/dashboard" aria-label="Admina" className="inline-flex items-center">
+            {/* <Link href="/dashboard" aria-label="Admina" className="inline-flex items-center">
               <Image src={LogoDark} alt="Admina" className="h-[30px] w-auto dark:hidden" priority />
               <Image src={LogoLight} alt="Admina" className="h-[30px] w-auto hidden dark:block" priority />
-            </Link>
+            </Link> */}
+            <div className="twin-panel__head">
+              <Link href="/dashboard" className="twin-panel__logo text-[22px] font-[700]" aria-label="Admina">Admina</Link>
+            </div>
             <button
               type="button"
               aria-label="Close menu"
